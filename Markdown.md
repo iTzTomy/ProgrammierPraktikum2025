@@ -66,5 +66,4 @@ Man kann beide Arten von Listen auch verschachteln:
 
 ## **Blockzitate**
 
-> "Es ist nichts beständiger als die Unbeständigkeit."
->   -- Immanuel Kant.
+> "Es ist nichts beständiger als die Unbeständigkeit.", Immanuel Kant.
