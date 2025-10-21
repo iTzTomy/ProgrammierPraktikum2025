@@ -24,8 +24,8 @@ Text kann **fett** oder _kursiv_ sein.
 
 Auflistungen sind wichtig. Manchmal sind sie ungeordnet.
 
-    * Sie erlauben Hervorhebung und Vergleiche.
-    * Sie erlauben auch Trennung von Gedanken.
+* Sie erlauben Hervorhebung und Vergleiche.
+* Sie erlauben auch Trennung von Gedanken.
 
 Manchmal wollen wir aber Gedanken ordnen.
 
