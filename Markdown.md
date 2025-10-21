@@ -46,3 +46,24 @@ Man kann beide Arten von Listen auch verschachteln:
     * Wieder zweite Ebene.
         * Und eine dritte Ebene gibt es auch!
         * Jawoll!
+
+---
+
+**F5:**
+
+## **Code-Blöcke**
+
+```bash
+        git add bash.md
+        git commit -m "bash.md erstellt"
+        git status
+        git push
+```
+
+---
+
+**F6:**
+
+## **Blockzitate**
+
+> "Es ist nichts beständiger als die Unbeständigkeit.", Immanuel Kant.
