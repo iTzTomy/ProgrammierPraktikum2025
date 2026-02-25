@@ -1,0 +1,28 @@
+Tomy@Tomy ~ 11:24:28  184
+$ ls
+ws
+Tomy@Tomy ~ 11:24:30  185
+$ uptime
+ 11:24:33 up 8 min,  1 user,  load average: 0.00, 0.00, 0.00
+Tomy@Tomy ~ 11:24:33  186
+$ whoami
+Tomy
+Tomy@Tomy ~ 11:24:40  188
+$ uname -a
+Linux Tomy 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+Tomy@Tomy ~ 11:24:46  189
+$ cat /etc/os-release
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.1
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Tomy@Tomy ~ 11:24:50  190
+$ python -V; pip -V
+Python 3.13.5
+pip 25.1.1 from /usr/lib/python3/dist-packages/pip (python 3.13)
