@@ -37,6 +37,3 @@ Da ich größtenteils in Reihenfolge der Kapitel gehe und die meisten Aufgaben e
 ### *F6: Wieviel in der zweiten Hälfte?*
 
 Ich würde sagen 50% einfach, 30% mittel und 20% schwer. 
-
-
-
