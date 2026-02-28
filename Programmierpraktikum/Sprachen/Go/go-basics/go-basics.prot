@@ -1,3 +1,29 @@
 Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 14:56:26  359 
 $ go run go-basics.go
 Hello, World!
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 13:22:02  379 
+$ go run go-basics.go
+Hello, World!
+Upper limit for fizzbuzz (Enter to proceed): 20
+FizzBuzz
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+FizzBuzz
+16
+17
+Fizz
+19
+Buzz
