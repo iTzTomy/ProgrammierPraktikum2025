@@ -1,0 +1,5 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-functions 15:08:41  380 
+$ go run go-functions.go
+2.5 <nil>
+0 division by zero
+1027
