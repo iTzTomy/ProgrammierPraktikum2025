@@ -4,6 +4,7 @@ import "fmt"
 
 func main() {
 
+	// A1
 	type Speaker interface {
     Speak() string
 	}
@@ -16,6 +17,32 @@ func main() {
 
 	s := NewString("Hallo")
 	fmt.Println(s.String())
+
+	// A3
+
+	s2 := NewString("Hallo Welt!")
+
+	buf := make([]byte, 4)
+
+	for {
+		n, err := s2.Read(buf)
+
+		if err != nil {
+			fmt.Println(err)
+			break
+		}
+
+		fmt.Println(string(buf[:n]))
+	}
+
+	// A4
+
+	s3 := NewString("")
+
+	s3.Write([]byte("Hallo "))
+	s3.Write([]byte("Welt!"))
+
+	fmt.Println(s3)
 }
 
 // A1
@@ -54,5 +81,31 @@ func (s MyString) String() string {
 
 // A3
 
-// Reader Interface 
-func (s MyString) Read(p []byte) (n int, err error)
+// Reader Interface
+func (s *MyString) Read(p []byte) (n int, err error) {
+
+	// Wenn alles gelesen wurde
+	if s.lastByteRead >= len(s.value) {
+		return 0, fmt.Errorf("EOF")
+	}
+
+	// so viele Bytes kopieren wie in den Puffer passen
+	n = copy(p, s.value[s.lastByteRead:])
+
+	// merken wie weit wir gelesen haben
+	s.lastByteRead += n
+
+	return n, nil
+}
+
+// A4
+
+// Write Interface 
+func (s *MyString) Write(p []byte) (n int, err error) {
+	// Bytes an bestehenden String anhängen
+	s.value += string(p)
+	// Anzahl der geschriebenen Bytes
+	return len(p), nil   
+}
+
+
