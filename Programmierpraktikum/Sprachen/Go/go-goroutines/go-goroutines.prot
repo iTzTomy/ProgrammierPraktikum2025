@@ -1,0 +1,8 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-goroutines 14:27:38  402 
+$ go run go-goroutines.go 
+Hello world!
+Hello world!
+Hello world delayed!
+Hello world delayed!
+^Csignal: interrupt
+
