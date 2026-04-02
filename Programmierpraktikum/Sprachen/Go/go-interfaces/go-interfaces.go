@@ -2,47 +2,72 @@ package main
 
 import "fmt"
 
-func main() {
-
-	// A1
+// A1
 	type Speaker interface {
     Speak() string
 	}
 
-	speakers := []Speaker{Cat{}, Dog{}}
+// A7
+func main() {
+    testCatsAndDogs()
+    testReadWrite()
+    testStringer()
+    testError()
+    testSpeaker()
+}
 
-	for _, speaker := range speakers {
-		fmt.Println(speaker.Speak())
-	}
+func testCatsAndDogs() {
+    speakers := []Speaker{Cat{}, Dog{}}
 
-	s := NewString("Hallo")
-	fmt.Println(s.String())
+    for _, speaker := range speakers {
+        fmt.Println(speaker.Speak())
+    }
+}
 
-	// A3
+func testReadWrite() {
+    s := NewString()
+    fmt.Printf("created empty string: %v\n", s.value == "")
+    fmt.Println("writing 'hi there'...")
+    _, _ = s.Write([]byte("hi "))
+    _, _ = s.Write([]byte("there"))
+    fmt.Printf("'hi there' has been written: %v\n", s.value == "hi there")
+}
 
-	s2 := NewString("Hallo Welt!")
+func testStringer() {
+    testString := "hello there"
+    s := NewString()
+    _, _ = s.Write([]byte(testString))
+    fmt.Printf("string produced via .String() is correct: %v\n", fmt.Sprintf(s.String()) == testString)
+}
 
-	buf := make([]byte, 4)
+func testError() {
+    errors := []error{
+        FileError{},
+        HTTPError{},
+        fmt.Errorf("I am a custom error"),
+    }
 
-	for {
-		n, err := s2.Read(buf)
+    messages := make(map[string]bool)
 
-		if err != nil {
-			fmt.Println(err)
-			break
-		}
+    for _, err := range errors {
+        messages[err.Error()] = true
+    }
 
-		fmt.Println(string(buf[:n]))
-	}
+    fmt.Printf("every error got a unique message: %v\n", len(messages) == len(errors))
+}
 
-	// A4
+type Cow struct{}
 
-	s3 := NewString("")
+func (c Cow) Speak() string {
+    return "Moo!"
+}
 
-	s3.Write([]byte("Hallo "))
-	s3.Write([]byte("Welt!"))
+func testSpeaker() {
+    speakers := []Speaker{Cat{}, Dog{}, Cow{}}
 
-	fmt.Println(s3)
+    for _, err := range speakers {
+        HandleSpeaker(err)
+    }
 }
 
 // A1
@@ -67,15 +92,15 @@ type MyString struct {
 }
 
 // Konstruktor
-func NewString(value string) *MyString {
+func NewString() *MyString {
 	return &MyString{
-		value: value,
+		value:        "",
 		lastByteRead: 0,
 	}
 }
 
 // Stringer Interface
-func (s MyString) String() string {
+func (s *MyString) String() string {
 	return s.value
 }
 
@@ -109,3 +134,33 @@ func (s *MyString) Write(p []byte) (n int, err error) {
 }
 
 
+// A5
+
+type HTTPError struct {
+	statusCode int
+}
+
+func (h HTTPError) Error() string {
+	return fmt.Sprintf("HTTP error with status code %d", h.statusCode)
+}
+
+type FileError struct {
+	reason string
+}
+
+func (f FileError) Error() string {
+	return fmt.Sprintf("File error: %s", f.reason)
+}
+
+// A6
+
+func HandleSpeaker(s Speaker) {
+	switch v := s.(type) {
+	case Cat:
+		fmt.Println("it's a Cat:", v.Speak())
+	case Dog:
+		fmt.Println("it's a Dog:", v.Speak())
+	default:
+		fmt.Println("neither a Cat or a Dog:", v.Speak())
+	}
+}
