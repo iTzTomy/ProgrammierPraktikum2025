@@ -1,0 +1,5 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-structs2 15:02:27  421 
+$ go run go-structs2.go
+Adresse von es1: &{}
+Adresse von es2: &{}
+Adresse von es3: &{}
