@@ -1,0 +1,7 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-maps 14:38:17  428 
+$ go run go-maps.go 
+map[0:0 1:1 2:2 3:3 4:4]
+testing positive cases...
+all positive cases passed!
+testing negative cases...
+all negative cases passed!
