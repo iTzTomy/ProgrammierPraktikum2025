@@ -24,7 +24,7 @@
 
 ### *F7:  Matchen Sie alle Zeichenketten, die mit "A" beginnen, zwischen 4 und 6 Zeichen lang sind und auf "e" enden (z. B. "Arche", "Ameise", "Alte", aber nicht "Abgründe").*
 
-`^A.{2,4}e`
+`A.{2,4}e`
 
 ### *F8: Matchen Sie alle 5-stelligen Zahlen.*
 
