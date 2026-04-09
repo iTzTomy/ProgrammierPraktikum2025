@@ -46,7 +46,3 @@ Greedy
 ### *F12: Testen Sie diesen Regex an dem Text "Anomalien". Wie unterscheiden sich die Treffer von F2 und F11?*
 
 Da F2 greedy ist wird das ganze Wort "Anomalien" ausgewählt, währendessen bei F11 wegen laziness nur "An" ausgewählt wird.
-
-
-
-
