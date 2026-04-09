@@ -33,7 +33,7 @@
 ### *F9: Erklären Sie, was der Unterschied zwischen "greedy" und "lazy" Quantoren ist.*
 
 Greedy-Quantoren versuchen, so viele Zeichen wie möglich zu matchen, während lazy (nicht-gierige) Quantoren so wenige Zeichen wie nötig matchen.
-Zum Beispiel matcht <.+> den längsten möglichen String zwischen < und >, während <.+?> nur bis zum nächsten > geht.
+Zum Beispiel matcht `<.+>` den längsten möglichen String zwischen `<` und `>`, während `<.+?>` nur bis zum nächsten `>` geht.
 
 ### *F10: Sind unsere Quantoren bisher "greedy" oder "lazy" gewesen?*
 
