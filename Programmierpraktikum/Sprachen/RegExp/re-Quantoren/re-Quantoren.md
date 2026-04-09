@@ -4,7 +4,7 @@
 
 ### *F2:  Matchen Sie jede Zeichenkette, der mit "A" beginnt, beliebig viele Zeichen dazwischen enthält und mit "n" endet.*
 
-`^A.*n`
+`A.*n`
 
 ### *F3: Wie können Sie trotz * dafür sorgen, dass ein Zeichen mindestens einmal vorkommt? Formulieren Sie dazu Wa*l um, sodass "a" mindestens einmal vorkommt.*
 
@@ -41,7 +41,7 @@ Greedy
 
 ### *F11: Die Diskussion enthält außerdem eine Tabelle, die zeigt, wie man "greedy" Quantoren in "lazy" Quantoren umwandelt und umgekehrt. Formulieren Sie ihren Regex aus F2 so um, dass er die kleinstmögliche Zeichenkette trifft, die die Bedingungen erfüllt.*
 
-`^A.*?n`
+`A.*?n`
 
 ### *F12: Testen Sie diesen Regex an dem Text "Anomalien". Wie unterscheiden sich die Treffer von F2 und F11?*
 
