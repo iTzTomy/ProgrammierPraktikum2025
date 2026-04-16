@@ -104,12 +104,12 @@ x = x * 2 - 1
 hypot2 = x * x + y * y
 c = (a + b) * (a - b)
 
-2. Ich finde die Regel, bei Default-Parametern und Keyword-Argumenten keine Leerzeichen um "=" zu verwenden (z. B. imag=0.0 statt imag = 0.0), nicht intuitiv, da ich einheitliche Abstände bei Operatoren bevorzugen würde; PEP 8 begründet dies jedoch mit der besseren Unterscheidbarkeit zwischen Zuweisung und Funktionsaufruf-Syntax.
+2. Ich finde die Regel, bei Default-Parametern und Keyword-Argumenten keine Leerzeichen um "=" zu verwenden (z. B. imag=0.0 statt imag = 0.0), nicht intuitiv, da ich einheitliche Abstände bei Operatoren bevorzugen würde, PEP 8 begründet dies jedoch mit der besseren Unterscheidbarkeit zwischen Zuweisung und Funktionsaufruf-Syntax.
 
 # Correct:
 def complex(real, imag=0.0):
     return magic(r=real, i=imag)
-    
+
 # Wrong:
 def complex(real, imag = 0.0):
     return magic(r = real, i = imag)
