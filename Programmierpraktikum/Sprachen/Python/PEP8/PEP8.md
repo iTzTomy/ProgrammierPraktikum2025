@@ -113,3 +113,11 @@ def complex(real, imag=0.0):
 # Wrong:
 def complex(real, imag = 0.0):
     return magic(r = real, i = imag)
+
+3. None immer mit is oder is not vergleichen. None ist ein spezielles Singleton-Objekt in Python. Deshalb sollte man nicht prüfen, ob zwei Werte „gleich“ sind, sondern ob es sich um exakt dasselbe Objekt handelt. Verwende daher immer is bzw. is not für None-Vergleiche.
+
+# Correct:
+if foo is not None:
+
+# Wrong:
+if not foo is None:
