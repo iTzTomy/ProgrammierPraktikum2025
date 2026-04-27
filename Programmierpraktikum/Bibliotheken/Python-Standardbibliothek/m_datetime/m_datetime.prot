@@ -1,0 +1,12 @@
+Tomy@Tomy ~/ws/propra-2025-10 17:04:12  480 
+$ /usr/bin/python /home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_datetime/m_datetime.py
+aktuelle Zeit: 2026-04-27 17:04:15.218157
+formatierte Zeit: Sunday, der 01. December 2024, 13:09 Uhr
+geparste Zeit: 2024-12-15 13:09:44
+Berliner Zeit: 2024-12-15 13:09:44+01:00
+Carcas Zeit: 2024-12-15 13:09:44-04:00
+Berlin UTC-Abstand: 1:00:00
+Caracas UTC-Abstand: -1 day, 20:00:00
+Caracas-nach-UTC: 2024-12-15 17:09:44+00:00
++1024d+512m: 2027-10-06 01:41:44+00:00
+durchschnittliche Ausführungszeit: 1 day, 7:00:31
