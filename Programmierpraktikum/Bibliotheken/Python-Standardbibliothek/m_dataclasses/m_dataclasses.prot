@@ -1,0 +1,29 @@
+Tomy@Tomy ~/ws/propra-2025-10 15:42:21  478 
+$ /usr/bin/python /home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_dataclasses/m_dataclasses.py
+Learning Python
+
+Unsortiert:
+Learning Python
+Head First Python
+Python Crash Course
+
+Sortiert:
+Head First Python
+Learning Python
+Python Crash Course
+
+Vor der Änderung des Jahres:
+Head First Python 2023
+Learning Python 2013
+Python Crash Course 2019
+
+Nach der Änderung des Jahres:
+Head First Python 2026
+Learning Python 2013
+Python Crash Course 2019
+
+Error: cannot assign to field 'year'
+
+This is a Book de
+
+Book(title='Head First Python', authors=['Paul Barry'], year='Zweitausendsechzehn', isbn='978-1492051299', language='en')
