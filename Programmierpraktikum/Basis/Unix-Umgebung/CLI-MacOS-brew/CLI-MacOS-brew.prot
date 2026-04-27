@@ -1,0 +1,6 @@
+Mac:propra-2025-10 tomy$ uname -a; cat /etc/os-release|grep PRETTY; python3 -V; pip3 -V
+Darwin Mac 25.3.0 Darwin Kernel Version 25.3.0: Wed Jan 28 20:56:35 PST 2026; root:xnu-12377.91.3~2/RELEASE_ARM64_T6030 arm64
+cat: /etc/os-release: No such file or directory
+Python 3.13.9
+pip 26.0 from /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pip (python 3.13)
+Mac:propra-2025-10 tomy$ 
