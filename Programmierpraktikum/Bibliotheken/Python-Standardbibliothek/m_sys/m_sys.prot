@@ -1,0 +1,12 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sys 01:45:43  965 
+$ python m_sys.py a b c >/tmp/a
+Meldung nach stderr
+
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sys 01:45:44  965 
+$ python m_sys.py falsch richtig falsch falsch
+sys.argv[2]: richtig
+Meldung nach stderr
+sys.version_info: 3.13.5
+sys.modules.keys(): ['sys', 'builtins', '_frozen_importlib', '_imp', '_thread', '_warnings', '_weakref', '_io', 'marshal', 'posix', '_frozen_importlib_external', 'time', 'zipimport', '_codecs', 'codecs', 'encodings.aliases', 'encodings', 'encodings.utf_8', '_signal', '_abc', 'abc', 'io', '__main__', '_stat', 'stat', '_collections_abc', 'errno', 'genericpath', 'posixpath', 'os.path', 'os', '_sitebuiltins', 'sitecustomize', 'site']
+sys.path: ['/home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sys', '/usr/lib/python313.zip', '/usr/lib/python3.13', '/usr/lib/python3.13/lib-dynload', '/usr/local/lib/python3.13/dist-packages', '/usr/lib/python3/dist-packages']
