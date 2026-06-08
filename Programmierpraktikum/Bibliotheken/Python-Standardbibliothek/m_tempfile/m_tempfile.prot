@@ -1,0 +1,12 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_tempfile 14:26:04  993 
+$ python m_tempfile.py 
+OS standard temp dir: /tmp
+path of temp dir: /tmp/propra-9rpwghl2
+temp file: /tmp/propra-9rpwghl2/tmpa_duxyge
+temp file exists after closing: True
+temp file content: Das ist der Inhalt meiner temporaeren Datei.
+temp file exists after with statement: False
+unnamed temp file name: 3
+spooled temp file name: None
+spooled temp file name after reaching 1KB size: 3
+temp dir exist after with statement: False
