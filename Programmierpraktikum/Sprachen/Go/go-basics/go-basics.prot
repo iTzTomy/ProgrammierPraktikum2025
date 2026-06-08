@@ -1,29 +1,29 @@
-Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 14:56:26  359 
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 14:55:49  512 
 $ go run go-basics.go
 Hello, World!
 
-Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 13:22:02  379 
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-basics 13:19:56  555 
 $ go run go-basics.go
 Hello, World!
 Upper limit for fizzbuzz (Enter to proceed): 20
-FizzBuzz
 1
 2
-Fizz
+fizz
 4
-Buzz
-Fizz
+buzz
+fizz
 7
 8
-Fizz
-Buzz
+fizz
+buzz
 11
-Fizz
+fizz
 13
 14
-FizzBuzz
+fizzbuzz
 16
 17
-Fizz
+fizz
 19
-Buzz
+buzz

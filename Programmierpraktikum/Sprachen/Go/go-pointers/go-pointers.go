@@ -2,14 +2,18 @@ package main
 
 import "fmt"
 
-func inc(p *int) {
-
-	*p = *p + 1
+func inc(startValue *int) {
+	*startValue = *startValue + 1
 }
 
 func main() {
-	p := 20
-	inc(&p)
-	fmt.Println(p)
+	// A1
+	num := 10
+	fmt.Println("Number before: ", num)
+	inc(&num)
+	fmt.Println("Number after: ", num)
+
+	// F1
 	inc(nil)
+
 }

@@ -1,47 +1,35 @@
 package main
 
 import (
-    "bufio"
-    "fmt"
-    "os"
-    "strconv"
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
 )
 
 func main() {
-    // "Hello, World"-Teil hier
-    fmt.Println("Hello, World!")
+	fmt.Println("Hello, World!")
 
-    scanner := bufio.NewScanner(os.Stdin)
+	scanner := bufio.NewScanner(os.Stdin)
 
-    fmt.Printf("Upper limit for fizzbuzz (Enter to proceed): ")
+	fmt.Printf("Upper limit for fizzbuzz (Enter to proceed): ")
 
-    scanner.Scan()
-    limitStr := scanner.Text()
+	scanner.Scan()
+	limitStr := scanner.Text()
 
-    // los geht's!
+	n, _ := strconv.ParseInt(limitStr, 10, 64)
 
-    // limitStr zu int64 umwandeln
+	limit := int(n)
 
-    integerValue, err := strconv.ParseInt(limitStr, 10, 64)
-    if err != nil {
-        print("Error:", err)
-    }
-
-    // in einer for-Schleife nochmal umwandeln: i <= int(limit)
-
-    for i := int64(0); i <= integerValue; i++ {
-        if i % 3 == 0 && i % 5 == 0 {
-            println("FizzBuzz")
-
-        } else if i % 3 == 0 {
-            println("Fizz")
-
-        } else if i % 5 == 0 {
-            println("Buzz")
-        
-        } else {
-            println(i)
-        }
-
-    }
+	for i := 1; i <= limit; i++ {
+		if (i%3 == 0) && (i%5 == 0) {
+			fmt.Println("fizzbuzz")
+		} else if i%3 == 0 {
+			fmt.Println("fizz")
+		} else if i%5 == 0 {
+			fmt.Println("buzz")
+		} else {
+			fmt.Println(i)
+		}
+	}
 }
