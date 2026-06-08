@@ -1,14 +1,14 @@
 ### *F1: Was passiert, wenn die Funktion `nil` als Parameter bekommt?*
 
-Wird der Funktion `inc` ein `nil`-Zeiger übergeben, kommt es zu einem Panic. Der Grund dafür ist, dass über den Zeiger auf einen Wert zugegriffen werden soll, obwohl dieser auf kein gültiges Objekt zeigt. Eine solche Dereferenzierung eines `nil`-Zeigers ist in Go nicht erlaubt.
+Wird der Funktion `inc` ein `nil`-Zeiger übergeben, kommt es zu einem Panic. Ein `nil`-Zeiger enthält keine gültige Speicheradresse. Beim Dereferenzieren des Zeigers versucht die Funktion auf einen Wert an einer nicht vorhandenen Speicherstelle zuzugreifen. Da dort kein gültiges Objekt existiert, bricht das Programm mit einer Fehlermeldung wegen einer `nil`-Zeiger-Dereferenzierung ab.
 
 ---
 
 ### *F2: Beschreiben Sie mit eigenen Worten, warum `a` im folgenden Beispiel nicht verändert wird, `b` aber sehr wohl.*
 
-Die Variable `a` bleibt unverändert, weil die Funktion lediglich eine Kopie ihres Wertes erhält. Änderungen innerhalb der Funktion betreffen daher nur diese Kopie und nicht die ursprüngliche Variable.
+Die Variable `a` wird nicht verändert, weil Go Funktionsparameter grundsätzlich per Wert übergibt. Beim Funktionsaufruf wird daher eine Kopie des Wertes von `a` erzeugt. Änderungen innerhalb der Funktion betreffen nur diese Kopie, während der ursprüngliche Wert von `a` im Speicher unverändert bleibt.
 
-Bei `b` wird dagegen ein Zeiger übergeben. Die Funktion erhält somit die Speicheradresse der Variablen und kann den Wert direkt an dieser Stelle verändern. Deshalb wird `b` tatsächlich auf den neuen Wert gesetzt.
+Bei `b` wird dagegen ein Zeiger übergeben. Der Zeiger enthält die Speicheradresse von `b`. Die Funktion erhält zwar ebenfalls nur eine Kopie des Zeigers, diese Kopie verweist jedoch auf dieselbe Speicherstelle wie der ursprüngliche Zeiger. Wenn die Funktion über den Zeiger auf den Wert zugreift und ihn verändert, wird direkt der Inhalt dieser Speicherstelle geändert. Dadurch ändert sich auch der Wert von `b`.
 
 ---
 
