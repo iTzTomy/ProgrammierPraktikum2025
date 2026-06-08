@@ -1,0 +1,33 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sqlite3 16:00:03  1012 
+$ python m_sqlite3.py create
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sqlite3 16:00:14  1012 
+$ python m_sqlite3.py query
+number of entries in 'books': 3
+fantasy books:
+['The Lord of The Rings']
+most common genre(s): ['Monograph', 'Fiction', 'Fantasy']
+
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sqlite3 16:15:52  1017 
+$ python m_sqlite3.py import
+
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_sqlite3 16:17:32  1018 
+$ python m_sqlite3.py query
+number of entries in 'books': 122
+fantasy books:
+['The Lord of The Rings',
+ 'The Hobbit',
+ 'A Dance with Dragons',
+ 'A Feast for Crows',
+ 'A Storm of Swords',
+ 'A Clash of Kings',
+ 'A Game of Thrones',
+ 'Harry Potter and the Deathly Hallows',
+ 'Harry Potter and the Half-Blood Prince',
+ 'Harry Potter and the Order of the Phoenix',
+ 'Harry Potter And The Goblet Of Fire',
+ 'Harry Potter And The Prisoner Of Azkaban',
+ 'Harry Potter and the Chamber of Secrets',
+ "Harry Potter and the Sorcerer's Stone"]
+most common genre(s): ['Self-Help']
