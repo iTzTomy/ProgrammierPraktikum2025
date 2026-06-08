@@ -1,0 +1,58 @@
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_subprocess 13:08:04  543 
+$ ps aux
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  23396 13520 ?        Ss   12:27   0:00 /sbin/init
+root           2  0.0  0.0   3072  1920 ?        Sl   12:27   0:00 /init
+root           7  0.8  0.0   3168  2116 ?        Sl   12:27   0:21 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          37  0.0  0.0  50940 15360 ?        Ss   12:27   0:00 /usr/lib/systemd/systemd-journald
+root          76  0.0  0.0  33224  9856 ?        Ss   12:27   0:00 /usr/lib/systemd/systemd-udevd
+root         152  0.0  0.0   6864  2560 ?        Ss   12:27   0:00 /usr/sbin/cron -f
+message+     154  0.0  0.0   7872  3968 ?        Ss   12:27   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activat
+root         165  0.0  0.0  18660  8832 ?        Ss   12:27   0:00 /usr/lib/systemd/systemd-logind
+root         213  0.0  0.2 2162968 43904 ?       Ssl  12:27   0:02 /usr/bin/containerd
+root         216  0.0  0.0   7772  2688 hvc0     Ss+  12:27   0:00 /sbin/agetty -o -- \u --noreset --noclear --keep-baud 115200,57600,38400,9600 - vt220
+root         217  0.0  0.0   8160  2688 tty1     Ss+  12:27   0:00 /sbin/agetty -o -- \u --noreset --noclear - linux
+root         265  0.0  0.4 2430804 80372 ?       Ssl  12:27   0:00 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         494  0.0  0.0   7284  4096 ?        Ss   12:27   0:00 login -- Tomy
+Tomy         504  0.0  0.0  22036 12160 ?        Ss   12:27   0:00 /usr/lib/systemd/systemd --user
+Tomy         506  0.0  0.0  22384  3452 ?        S    12:27   0:00 (sd-pam)
+Tomy         530  0.0  0.0   7352  3968 pts/1    Ss+  12:27   0:00 -bash
+root         544  0.0  0.0   3088  1028 ?        Ss   12:27   0:00 /init
+root         545  0.0  0.0   3088  1164 ?        S    12:27   0:00 /init
+Tomy         546  0.0  0.0   2680  1536 pts/0    Ss+  12:27   0:00 sh -c "$VSCODE_WSL_EXT_LOCATION/scripts/wslServer.sh" 6a44c352bd24569c417e530095901b649
+Tomy         547  0.0  0.0   2680  1664 pts/0    S+   12:27   0:00 sh /mnt/c/Users/Tomyd/.vscode/extensions/ms-vscode-remote.remote-wsl-0.104.3/scripts/ws
+Tomy         626  0.0  0.0   2680  1664 pts/0    S+   12:27   0:00 sh /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/bin/code-serv
+Tomy         630  0.2  1.0 1808408 170516 pts/0  Sl+  12:27   0:05 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+root         642  0.0  0.0   3080  1028 ?        Ss   12:27   0:00 /init
+root         643  0.0  0.0   3096  1036 ?        S    12:27   0:00 /init
+Tomy         649  0.0  0.3 1415416 64824 pts/2   Ssl+ 12:27   0:00 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node -e const ne
+Tomy         656  0.1  0.4 1556500 76456 pts/0   Sl+  12:27   0:03 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+root         670  0.0  0.0   3080  1028 ?        Ss   12:27   0:00 /init
+root         671  0.0  0.0   3096  1164 ?        S    12:27   0:00 /init
+Tomy         673  0.0  0.3 1410184 60652 pts/3   Ssl+ 12:27   0:02 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node -e const ne
+Tomy         684  0.0  0.3 1724880 63680 pts/0   Sl+  12:27   0:01 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy         697  2.9  4.0 28303760 660776 pts/0 Sl+  12:27   1:11 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node --dns-resul
+root         775  0.0  0.0   3088  1028 ?        Ss   12:27   0:00 /init
+root         776  0.0  0.0   3088  1036 ?        S    12:27   0:00 /init
+Tomy         777  0.0  0.0   2680  1664 pts/9    Ss+  12:27   0:00 /bin/sh -c cd '/home/Tomy/ws/propra-2025-10' && /bin/sh
+Tomy         778  0.0  0.0   2680  1920 pts/9    S+   12:27   0:00 /bin/sh
+Tomy         792  0.0  0.3 1408904 51796 pts/9   Sl+  12:27   0:00 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy         818  0.0  0.0   2680  1664 pts/9    S+   12:27   0:00 /bin/sh
+root         834  0.0  0.0   3088  1028 ?        Ss   12:27   0:00 /init
+root         835  0.0  0.0   3088  1036 ?        S    12:27   0:00 /init
+Tomy         836  0.0  0.0   2680  1536 pts/11   Ss+  12:27   0:00 /bin/sh -c cd '/mnt/c/Users/Tomyd/AppData/Local/Programs/Microsoft VS Code' && /bin/sh
+Tomy         837  0.0  0.0   2680  1664 pts/11   S+   12:27   0:00 /bin/sh
+Tomy         847  0.1  0.4 1416744 68316 pts/11  Sl+  12:27   0:02 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy         875  0.0  0.5 1502092 83956 pts/0   Sl+  12:27   0:00 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy         912  0.0  0.0  32012  5240 pts/0    Sl+  12:27   0:00 /home/Tomy/.vscode-server/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/pyth
+Tomy        1010  0.0  0.0   7624  4224 pts/12   Ss+  12:27   0:00 /bin/bash --init-file /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b64996
+Tomy        1109  0.6  3.8 11513364 628308 pts/0 Sl+  12:28   0:16 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy        2260  0.0  0.7 1458792 118760 pts/0  Sl+  12:30   0:00 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy        4255  0.0  0.0   7624  4352 pts/4    Ss+  12:34   0:00 /bin/bash --init-file /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b64996
+Tomy        7536  0.0  0.0   7624  4352 pts/5    Ss+  12:41   0:00 /bin/bash --init-file /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b64996
+Tomy       46492  0.0  0.3 1489228 64568 pts/0   Sl+  13:03   0:00 /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b649960f9f8/node /home/Tomy/
+Tomy       48823  0.1  0.0   7624  4480 pts/6    Ss   13:08   0:00 /bin/bash --init-file /home/Tomy/.vscode-server/bin/6a44c352bd24569c417e530095901b64996
+Tomy       48927  0.0  0.0   9396  4096 pts/6    R+   13:08   0:00 ps aux
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_subprocess 13:08:12  544 
+$ python m_subprocess.py
+interactive bash shells running: 1
