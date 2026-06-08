@@ -1,0 +1,3 @@
+GET /inst/ag-se/teaching/K-ProPra-2025-10/http-GET.html HTTP/1.1
+Host: www.inf.fu-berlin.de
+

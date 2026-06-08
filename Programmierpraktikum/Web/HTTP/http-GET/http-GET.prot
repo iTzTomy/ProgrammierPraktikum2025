@@ -1,0 +1,263 @@
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Web/HTTP/http-GET 18:38:50  520 
+$ cat HTTP-GET-request.crlf
+GET /inst/ag-se/teaching/K-ProPra-2025-10/http-GET.html HTTP/1.1
+Host: www.inf.fu-berlin.de
+
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Web/HTTP/http-GET 18:39:50  521 
+$ nc www.inf.fu-berlin.de 80 < HTTP-GET-request.crlf
+HTTP/1.1 200 OK
+Date: Sun, 07 Jun 2026 16:40:18 GMT
+Server: Apache/2.4.67 (Debian)
+Last-Modified: Wed, 25 Mar 2026 18:19:47 GMT
+ETag: "3f8e-64ddd501aecf5"
+Accept-Ranges: bytes
+Content-Length: 16270
+Vary: Accept-Encoding
+Content-Type: text/html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link href="sedrila.css" rel="stylesheet">
+    <link href="local.css" rel="stylesheet">
+    <link href="codehilite.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <title>HTTP GET: Abrufen von Ressourcen (request, response, status codes)</title>
+</head>
+<body>
+  <script src="sidebar.js" defer></script>
+  <div id="preheader"></div>
+
+  <header role="banner" class="header">
+    <div class="header_in">
+      <button type="button" class="toggle" id="toggle">
+        <span class="toggle"></span>
+      </button>
+      <a href="index.html">Programmierpraktikum WiSe 2025/2026, Bachelor Informatik, FU Berlin</a>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="sidebar">
+      
+  <div class='indent0 no-stage'><a href='chapter-Basis.html' title="Basis: Unverzichtbare Arbeitsgrundlagen">Basis</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Sprachen.html' title="Programmiersprachen">Sprachen</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Bibliotheken.html' title="Programm-Bibliotheken (Libraries, Frameworks)">Bibliotheken</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Testen.html' title="Testen">Testen</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Debugging.html' title="Defektlokalisierung (Debugging)">Debugging</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Bestandscode.html' title="Arbeiten mit Bestandscode">Bestandscode</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Web.html' title="Web-Entwicklung">Web</a></div>
+    <div class='indent1 no-stage'><a href='HTTP.html' title="HTTP">HTTP</a></div>
+      <div class='indent2 stage-beta'><a href='http-GET.html' title="HTTP GET: Abrufen von Ressourcen (request, response, status codes)">http-GET</a> <span class='difficulty2' title='Difficulty: low'>&#x26ab;&#xfe0e;</span> <span class='timevalue-decoration' title='Timevalue: 1.0 hours'>1.0</span><span class='assumed-by-decoration' title='assumed by: m_requests, FastAPI-GET, http-POST, http-State, http-Status, js-DOM-Async-Fetch, django-form, django-model, django-routing, django-template, django-views, curl'></span><span class='assumes-decoration' title='assumes: redirect'></span></div>
+      <div class='indent2 stage-beta'><a href='http-POST.html' title="HTTP POST: Daten an Server übermitteln (request body, forms)">http-POST</a> <span class='difficulty2' title='Difficulty: low'>&#x26ab;&#xfe0e;</span> <span class='timevalue-decoration' title='Timevalue: 1.5 hours'>1.5</span><span class='assumed-by-decoration' title='assumed by: m_requests, FastAPI-CRUD, http-Status, html-Formulare, django-form, django-model, django-routing, django-template, django-views, curl'></span><span class='assumes-decoration' title='assumes: http-GET'></span></div>
+      <div class='indent2 stage-beta'><a href='http-State.html' title="HTTP Zustandslosigkeit und Cookies">http-State</a> <span class='difficulty2' title='Difficulty: low'>&#x26ab;&#xfe0e;</span> <span class='timevalue-decoration' title='Timevalue: 1.0 hours'>1.0</span><span class='assumed-by-decoration' title='assumed by: FastAPI-GET, curl'></span><span class='assumes-decoration' title='assumes: http-GET'></span></div>
+      <div class='indent2 stage-beta'><a href='http-Status.html' title="HTTP-Statuscodes verstehen und klassifizieren">http-Status</a> <span class='difficulty2' title='Difficulty: low'>&#x26ab;&#xfe0e;</span> <span class='timevalue-decoration' title='Timevalue: 1.0 hours'>1.0</span><span class='assumed-by-decoration' title='assumed by: FastAPI-CRUD, js-DOM-Async-Fetch'></span><span class='assumes-decoration' title='assumes: http-GET, http-POST'></span></div>
+    <div class='indent1 no-stage'><a href='HTML.html' title="HTML">HTML</a></div>
+    <div class='indent1 no-stage'><a href='CSS.html' title="CSS">CSS</a></div>
+    <div class='indent1 no-stage'><a href='JavaScript.html' title="JavaScript">JavaScript</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Werkzeuge.html' title="Sonstige Werkzeuge">Werkzeuge</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Programmierpraxis.html' title="Programmierpraxis: Projekte in mehreren Schritten">Programmierpraxis</a></div>
+  <div class='indent0 no-stage'><a href='chapter-Feedback.html' title="Rückmeldungen von Ihnen an uns über das ProPra">Feedback</a></div>
+  <div class='indent0 no-stage'><a href='glossary.html'>Begriffsverzeichnis</a></div>
+  </nav>
+  <div class="main" id="main">
+   
+      
+        <nav><span class="breadcrumbs"><a href='index.html' title="Programmierpraktikum WiSe 2025/2026, Bachelor Informatik, FU Berlin">ProPra-2025-10</a> &gt; <a href='chapter-Web.html' title="Web-Entwicklung">Web</a> &gt; <a href='HTTP.html' title="HTTP">HTTP</a> &gt; <a href='http-GET.html' title="HTTP GET: Abrufen von Ressourcen (request, response, status codes)">http-GET</a></span></nav>
+      
+   
+   <main>
+    
+      
+        <h1>HTTP GET: Abrufen von Ressourcen (request, response, status codes)</h1>
+      
+    
+    
+    
+<aside class='assumes-requires-linkblock'>
+ <div class='assumes-links'>
+     <a href='redirect.html' class='partref-link'>redirect</a>
+ </div>
+</aside>
+
+
+    
+  <div id="taskbody" class="pagetype-task pagetype-task-difficulty2">
+      <section class='section section-goal'>
+<div class='section-subtypes section-goal-subtypes'>
+<div class='section-subtype section-goal-idea'>Idea</div>
+<div class='section-subtype section-goal-trial'>Trial</div>
+</div>
+<h2>Ziel</h2>
+<p>Ich verstehe Aufbau und Bedeutung einer GET-Anfrage und -Antwort in HTTP.</p>
+</section>
+<section class='section section-background'>
+<div class='section-subtypes section-background-subtypes'>
+<div class='section-subtype section-background-default'></div>
+</div>
+<h2>Hintergrund</h2>
+<p>Jede Stunde passieren Milliarden von Abrufen von Webservern.
+Fast alle diese Abrufe benutzen das <em>Verb</em> "GET".
+Diese superwichtige Säule der praktischen Informatik sollte jede_r verstehen,
+der technisch mit dem Web zu tun hat.</p>
+</section>
+<section class='section section-instructions'>
+<div class='section-subtypes section-instructions-subtypes'>
+<div class='section-subtype section-instructions-loose'>Loose</div>
+</div>
+<h2>Arbeitsschritte</h2>
+<h3 id="orientieren">Orientieren</h3>
+<ul>
+<li>HTTP basiert auf zeilenweise strukturiertem Text und ist deshalb für Menschen leicht lesbar;
+  eine sehr hilfreiche Eigenschaft.</li>
+<li>Es basiert ferner auf einzelnen Paaren aus Anfrage (<em>request</em>) eines Klienten (<em>client</em>)
+  und zugehöriger Antwort (<em>response</em>) eines Servers.
+  "Einzeln" heißt, die Paare haben miteinander aus Sicht von HTTP nichts zu tun,
+  das Protokoll verwaltet also keinen Zustand einer längerlebigen Verbindung ("zustandsloses Protokoll").
+  (Achtung: Mit dem <em>keep-alive</em> Mechanismus kann "untendrunter" die für HTTP benutzte TCP-Verbindung
+  sehr wohl über mehrere Requests hinweg aufrechterhalten werden, um Aufwand zu sparen.)</li>
+<li>Sowohl Request als auch Response bestehen aus Kopfzeilen (<em>headers</em>) und einem Rumpf (<em>body</em>).</li>
+</ul>
+<p>So weit, so simpel. Allerdings gibt es dahinter jede Menge Einzelheiten:
+Lesen Sie auf der
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP">MDN-Seite "HTTP"</a>
+die Einleitung (bis vor "HTTP Guides")
+und überfliegen Sie den Rest: 
+Verständliches verstehen, unverständliches als Stichwort zur Kenntnis nehmen.
+Links brauchen Sie dabei auf keinen Fall zu verfolgen.</p>
+<p><span class='enumeration-eq'>1</span> Was hat Sie von diesem Inhalt am meisten überrascht?</p>
+<h3 id="get-eine-webseite-abrufen">"GET": Eine Webseite abrufen</h3>
+<p>Nun arbeiten wir darauf zu, eine handgeschriebene Anfrage an einen Webserver durchzuführen, 
+um HTTP gewissermaßen persönlich zu erleben.</p>
+<p>Verfolgen Sie auf obiger Seite den Link 
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers">HTTP headers</a>,
+lesen Sie bis zum Link 
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/Request_header">Request headers</a>,
+verfolgen Sie den
+und lesen Sie bis vor "See also".<br />
+Wir merken, dass es bei den Einzelheiten schnell recht kompliziert wird.
+Viele der Unterscheidungen im Protokoll, z.B. zwischen "request headers", 
+"representation headers" und "simple headers"
+sind in der Praxis oft nicht wichtig und werden deshalb im Sprachgebrauch oft auch nicht gemacht.</p>
+<p>Manchmal sind sie aber doch wichtig, sodass man zumindest wissen sollte, dass man
+ungenau redet und ein paar der detaillierteren Begriffe zumindest <em>kennen</em> sollte, um
+im Bedarfsfall zu merken, wenn genaueres Hinsehen nötig ist.</p>
+<p>Lesen Sie nun auf der Seite 
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/GET">GET</a>
+den Aufbau eines HTTP-GET-Requests nach.</p>
+<p><span class='enumeration-eq'>2</span> Verstehen Sie die Eigenschaften "safe" und "idempotent" von GET.
+Sind diese unabhängig voneinander oder impliziert eine die andere (und in welche Richtung)?</p>
+<p><span class='enumeration-er'>1</span> Schreiben Sie den Text für einen minimalen GET-Request auf die Seite
+<a href="">HTTP/index.html</a>
+des ProPra in eine Datei <code>HTTP-GET-request.crlf</code>.
+Ein minimaler GET-Request muss als Header einzig <code>Host:</code> enthalten.
+Die Zeilen müssen (das gilt generell im Header-Bereich von HTTP-Requests und -Responses)
+mit CRLF getrennt sein, nicht nur mit LF wie sonst auf Unix üblich.
+CR hat Code 13 (Ctrl-M), LF had Code 10 (Ctrl-J).
+Mit dem nano-Editor kann man
+<a href="https://www.nano-editor.org/dist/v5/cheatsheet.html">Steuerzeichen mittels Alt-V eingeben</a>.</p>
+<p><span class='enumeration-eq'>3</span> Betrachten Sie <a href="https://www.rfc-editor.org/rfc/rfc2616">RFC 2616</a>,
+den Standard, der HTTP 1.1 beschreibt.
+Der Standard ist die definitive Quelle für alle Fragen über HTTP in der Theorie
+(in der Praxis kommen regelmäßig noch ein paar Aspekte hinzu).
+Finden Sie per Inhaltsverzeichnis und Link-Verfolgung die Stelle,
+wo die Verbindlichkeit von <code>Host:</code> erklärt ist.
+Zitieren Sie den entsprechenden Satz und nennen Sie den Abschnitt, wo er steht.</p>
+<div class='blockmacro blockmacro-notice'>
+<strong>Bemerkung:</strong><p>
+Vorsicht bei den Standards: 
+RFC 2616 (von 1999) ist für unsere Anfängerzwecke in dieser Aufgabe gut geeignet,
+aber er ist nicht die aktuelle Fassung des Standards zu HTTP 1.1,
+denn das ist
+<a href="https://www.rfc-editor.org/rfc/rfc7230">RFC 7230</a> von 2014.
+Ups, nein auch nicht. Sondern 
+<a href="https://www.rfc-editor.org/rfc/rfc9112">RFC 9112</a> von 2022.
+Außerdem gibt es inzwischen auch HTTP 2 und HTTP 3;
+trotzdem ist für viele Programmierzwecke weiterhin HTTP 1.1 die richtige Basis.</p>
+<p>Um in so einem Dickicht nicht den Überblick zu verlieren, ist sehr oft
+Wikipedia ein guter Ausgangspunkt: 
+<a href='https://en.wikipedia.org/wiki/HTTP'>https://en.wikipedia.org/wiki/HTTP</a>
+</p></div>
+<p><span class='enumeration-ec'>1</span> Installieren Sie nötigenfalls das apt-Paket <code>netcat</code>.<br />
+Zeigen Sie die vorbereitete Eingabe vor (<code>cat HTTP-GET-request.crlf</code>).<br />
+Führen Sie Ihre Anfrage aus: 
+<code>nc name.des.webservers 80 &lt;HTTP-GET-request.crlf</code>.<br />
+<code>nc</code> sendet Eingabedaten unverändert an einen Port eines anderen Rechners
+und zeigt empfangene Daten auf der Standardausgabe an.</p>
+<h3 id="get-response-statuscode">GET-Response Statuscode</h3>
+<p>Sie sollten also nun die HTTP-Response sehen können.
+Die erste Zeile enthält den Statuscode.
+Sie sollten einen der folgenden erhalten haben: 200, 301, 302, 400, 403, 404.</p>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status">Lesen Sie grob nach</a>, 
+was diese sechs Codes bedeuten,
+denn die sind äußerst wichtig bei der Nutzung von HTTP.
+Dann erst geht es bitte hier weiter:</p>
+<ul>
+<li>Bei Statuscode 200 waren Sie erfolgreich.</li>
+<li>Bei 301 oder 302 befolgen Sie bitte den Hinweis aus dem Rumpf.<br />
+  Machen Sie einen entsprechenden neuen Request.<br />
+  Haben Sie keinen solchen Code erhalten, rufen Sie einen Shortlink auf, um das zu erleben,
+  z.B. <a href='http://tinyurl.com/myalias'>http://tinyurl.com/myalias</a>; bei denen ist Umlenken der Job.</li>
+<li>Bei 400 war der Request in der Eingabdatei nicht wohlgeformt.<br />
+  Korrigieren Sie das und versuchen Sie erneut (Haben Sie CRLF benutzt?)</li>
+<li>Bei 403 ist vermutlich ein Login nötig; das lösen wir hier nicht.<br />
+  Rufen Sie ersatzweise irgendeine andere Webseite ab, nichts vom ProPra.</li>
+<li>Bei 404 ist die Adresse der Ressource in der Eingabedatei falsch.<br />
+  Korrigieren Sie das und versuchen Sie erneut.</li>
+</ul>
+<p>Diese Korrekturschritte gehören ggf. mit ins Kommandoprotokoll.</p>
+<p>In der Aufgabe <a href='http-Status.html' class='partref-link'>http-Status</a> lernen wir diese Codes genauer kennen.</p>
+<h3 id="get-response-content-type">GET-Response Content-Type</h3>
+<p>Unter dem Statuscode folgen in der Antwort die Response-Header.
+Der weitaus wichtigste davon ist <code>Content-Type</code>,
+der den sogenannten <em>media type</em> oder <em>MIME type</em> angibt.</p>
+<p>Lesen Sie den oberen Teil der Seite 
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/MIME_types">MIME types</a>
+bis vor "Multipart types".</p>
+<p><span class='enumeration-eq'>4</span> Welche MIME-Types bekommt man korrekterweise, wenn man folgende Sorten
+von Ressource abruft: Eine PDF-Datei; ein JPG-Bild; eine MS-Word-Datei?</p>
+<p><span class='enumeration-eq'>5</span> Lesen Sie direkt im 
+<a href="https://www.rfc-editor.org/rfc/rfc2616">HTTP-Standard RFC 2616</a> nach,
+um folgende Frage zu beantworten:
+Warum gibt es die Angabe <code>charset</code> im <code>Content-Type</code>-Header
+(<code>Content-Type: text/html; charset=utf-8</code>),
+wenn es doch einen separaten Header <code>Content-Encoding</code> gibt?</p>
+</section>
+<section class='section section-submission'>
+<div class='section-subtypes section-submission-subtypes'>
+<div class='section-subtype section-submission-information'>Information</div>
+<div class='section-subtype section-submission-snippet'>Snippet</div>
+<div class='section-subtype section-submission-trace'>Trace</div>
+</div>
+<h2>Abgabe</h2>
+<p>Geben Sie ein Markdown-Dokument ab mit knappen Antworten zu den oben gestellten Fragen
+<span class='enumeration-erefq'>1</span>, <span class='enumeration-erefq'>2</span>, &hellip;<br />
+Geben Sie diese Marker und den (ggf. sinnvoll verkürzten) Text der Frage in übersichtlichem Layout mit an.  </p>
+<p>Geben Sie ein <a href='Kommandoprotokolle.html' class='partref-link'>Kommandoprotokoll</a> ab,
+das nur die Prompts, Eingaben und Ausgaben der obigen Kommandos <span class='enumeration-erefc'>1</span>, <span class='enumeration-erefc'>2</span>, &hellip;
+enthält.
+Entfernen Sie vor Abgabe eventuelle Fehlversuche und sonstige zusätzliche Kommandos
+aus dem Protokoll und prüfen Sie das Resultat mit <code>sedrila  student --op webapp</code>.</p>
+<p>Geben Sie auch die Datei <code>HTTP-GET-request.crlf</code> mit ab.</p>
+</section>
+  </div>
+ 
+    <!--- subsequent tasks: -->
+    
+    
+<aside class='assumedby-requiredby-linkblock'>
+ <div class='assumedby-links'>
+     <a href='FastAPI-GET.html' class='partref-link'>FastAPI-GET</a>, <a href='curl.html' class='partref-link'>curl</a>, <a href='django-form.html' class='partref-link'>django-form</a>, <a href='django-model.html' class='partref-link'>django-model</a>, <a href='django-routing.html' class='partref-link'>django-routing</a>, <a href='django-template.html' class='partref-link'>django-template</a>, <a href='django-views.html' class='partref-link'>django-views</a>, <a href='http-POST.html' class='partref-link'>http-POST</a>, <a href='http-State.html' class='partref-link'>http-State</a>, <a href='http-Status.html' class='partref-link'>http-Status</a>, <a href='js-DOM-Async-Fetch.html' class='partref-link'>js-DOM-Async-Fetch</a>, <a href='m_requests.html' class='partref-link'>m_requests</a>
+ </div>
+</aside>
+
+
+   </main>  
+  
+   <footer>
+      <p class="copyright">Generated by <a href="https://sedrila.readthedocs.io/en/latest/">sedrila</a></p>
+   </footer>
+  
+  </div>
+</body>
+</html>(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Web/HTTP/http-GET 18:40:24  522 

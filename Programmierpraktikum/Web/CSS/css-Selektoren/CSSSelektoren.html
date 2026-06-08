@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selektoren</title>
+
+    <style>
+        .quadrat {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 2px solid black;
+            margin: 10px;
+        }
+
+        /* Überschreibt die Hintergrundfarbe über eine zusätzliche Klasse */
+        .rot {
+            background-color: red;
+        }
+
+        /* Überschreibt die Hintergrundfarbe über eine ID */
+        #gruen {
+            background-color: green;
+        }
+
+        /* Beim Überfahren mit der Maus */
+        .quadrat:hover {
+            background-color: yellow !important;
+            border: 4px solid red !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Quadrat 1: nur die Standardklasse -->
+    <div class="quadrat"></div>
+
+    <!-- Quadrat 2: zusätzliche Klasse überschreibt die Farbe -->
+    <div class="quadrat rot"></div>
+
+    <!-- Quadrat 3: ID überschreibt die Farbe -->
+    <div class="quadrat" id="gruen"></div>
+
+    <!-- Quadrat 4: Inline-Style überschreibt die Farbe -->
+    <div class="quadrat" style="background-color: orange;"></div>
+
+</body>
+</html>

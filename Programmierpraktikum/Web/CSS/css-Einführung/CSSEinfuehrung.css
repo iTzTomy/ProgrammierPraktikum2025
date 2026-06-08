@@ -1,0 +1,14 @@
+body {
+    background-color: lightgoldenrodyellow;
+}
+
+p,
+ul {
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: normal;
+}
+
+h2 {
+    color: rgb(216, 106, 33);
+}
