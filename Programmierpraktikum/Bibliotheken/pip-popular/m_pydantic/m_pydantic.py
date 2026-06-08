@@ -56,3 +56,4 @@ c_parsed = GradeEntry2.model_validate_json(c_json)
 # A9
 print("\nA9:", c_parsed)
 print("A9 type of date:", type(c_parsed.date))
+
