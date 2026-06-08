@@ -1,0 +1,32 @@
+{
+  "Students": [
+    {
+      "Name": "Max",
+      "Subjects": ["Softwaretechnik", "Lineare Algebra", "Programmierpraktikum"],
+      "FavoriteSubject": "Programmierpraktikum",
+      "FavoriteProgrammingLanguage": "Python",
+      "LectureTimes": {
+        "Softwaretechnik": {
+          "Day1": "Montag",
+          "Day2": "Mittwoch",
+          "StartTime": "10:00",
+          "EndTime": "12:00"
+        },
+        "LineareAlgebra": {
+          "Day1": "Dienstag",
+          "Day2": "Donnerstag",
+          "StartTime": "14:00",
+          "EndTime": "16:00"
+        },
+        "Programmierpraktikum": null
+      },
+      "DesiredGrades": {
+        "Softwaretechnik": 1.3,
+        "LineareAlgebra": 2.7
+      }
+    },
+    {
+      "Name": "Miki"
+    }
+  ]
+}
