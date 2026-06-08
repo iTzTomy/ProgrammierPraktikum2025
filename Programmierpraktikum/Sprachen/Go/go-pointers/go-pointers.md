@@ -1,21 +1,19 @@
-### F1: Was passiert, wenn die Funktion `nil` als Parameter bekommt?
+### *F1: Was passiert, wenn die Funktion `nil` als Parameter bekommt?*
 
-Wenn man der Funktion `inc` den Wert `nil` gibt, **stürzt das Programm ab** (es gibt einen **Panic**), weil man versucht, etwas zu ändern, das gar nicht existiert (nil-Zeiger-Dereferenzierung)
-
----
-
-### F2: Beschreiben Sie mit eigenen Worten, warum `a` im folgenden Beispiel nicht verändert wird, `b` aber sehr wohl.
-
-- `a` bleibt unverändert, weil `change` nur eine **Kopie des Werts** bekommt und diese Kopie ändert.  
-- `b` wird auf 42 geändert, weil `changePointer` die **Adresse von b** (`&b`) bekommt und direkt den Wert an dieser Speicherstelle überschreibt.
+Wird der Funktion `inc` ein `nil`-Zeiger übergeben, kommt es zu einem Panic. Der Grund dafür ist, dass über den Zeiger auf einen Wert zugegriffen werden soll, obwohl dieser auf kein gültiges Objekt zeigt. Eine solche Dereferenzierung eines `nil`-Zeigers ist in Go nicht erlaubt.
 
 ---
 
-### F3: Was wird im folgenden Beispiel auf die Kommandozeile ausgegeben? Warum?
+### *F2: Beschreiben Sie mit eigenen Worten, warum `a` im folgenden Beispiel nicht verändert wird, `b` aber sehr wohl.*
 
-Die Funktion `setToNil` bekommt nur eine **Kopie vom Zeiger** (nicht den echten Zeiger selbst).  
+Die Variable `a` bleibt unverändert, weil die Funktion lediglich eine Kopie ihres Wertes erhält. Änderungen innerhalb der Funktion betreffen daher nur diese Kopie und nicht die ursprüngliche Variable.
 
-Deshalb ändert `p = nil` nur diese Kopie innerhalb der Funktion.  
-Der originale Zeiger `xptr` in `main` bleibt unverändert und zeigt weiterhin auf die Zahl `x`.
+Bei `b` wird dagegen ein Zeiger übergeben. Die Funktion erhält somit die Speicheradresse der Variablen und kann den Wert direkt an dieser Stelle verändern. Deshalb wird `b` tatsächlich auf den neuen Wert gesetzt.
 
-Darum sieht man beim `Println` immer noch die Adresse und nicht `nil`.
+---
+
+### *F3: Was wird im folgenden Beispiel auf die Kommandozeile ausgegeben? Warum?*
+
+Auf der Kommandozeile wird weiterhin die Adresse ausgegeben, auf die `xptr` zeigt. Der Wert ist also nicht `nil`.
+
+Der Grund dafür ist, dass `setToNil` nur eine Kopie des Zeigers erhält. Die Zuweisung `p = nil` verändert deshalb lediglich diese lokale Kopie innerhalb der Funktion. Der ursprüngliche Zeiger `xptr` in `main` bleibt unverändert und zeigt weiterhin auf die Variable `x`.
