@@ -61,3 +61,4 @@ In der Praxis gilt:
 - `click`: Reaktion auf einen Klick, z. B. auf einen Button.
 - `input`: Reaktion auf jede einzelne Änderung während der Eingabe.
 - `change`: Reaktion erst nach Abschluss einer Änderung.
+
