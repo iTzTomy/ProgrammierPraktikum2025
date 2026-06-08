@@ -54,3 +54,4 @@ Nachteile:
 
 Ich würde **application/json** verwenden, wenn komplexe oder verschachtelte Daten übertragen werden sollen, beispielsweise Benutzerprofile, Warenkörbe oder API-Anfragen. Für einfache Formulare mit wenigen Eingabefeldern ist **application/x-www-form-urlencoded** meist ausreichend.
 
+
