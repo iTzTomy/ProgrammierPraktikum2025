@@ -18,7 +18,7 @@ var books = []struct {
 
 ### *F3: Was fällt Ihnen während der Ausführung auf?*
 
-Die Adressen der leeren Strukturen sind auch leer, da es nichts zu speichern gibt. 
+Die ausgegebenen Adressen können identisch sein, obwohl drei verschiedene Variablen erzeugt wurden. Der Grund ist, dass eine leere Struktur (`struct{}`) keine Felder besitzt und daher 0 Byte Speicher benötigt. Go darf deshalb mehreren leeren Strukturen dieselbe Adresse zuweisen.
 
 ### *F4: Was wäre Ihrer Meinung nach ein guter Grund, eine Struktur per Zeiger statt per Wert zu übergeben? Und was wäre ein weniger überzeugender Grund?*
 

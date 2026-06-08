@@ -18,8 +18,9 @@ func testEmptyStruct() {
     es2 := emptyStruct{}
     es3 := emptyStruct{}
 
-    fmt.Println("Adresse von es1:", &es1)
-    fmt.Println("Adresse von es2:", &es2)
-    fmt.Println("Adresse von es3:", &es3)
+    fmt.Printf("Adresse von es1: %p\n", &es1)
+	fmt.Printf("Adresse von es2: %p\n", &es2)
+	fmt.Printf("Adresse von es3: %p\n", &es3)
+    
 }
 

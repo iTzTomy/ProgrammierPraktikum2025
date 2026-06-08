@@ -1,5 +1,5 @@
-Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-structs2 15:02:27  421 
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Sprachen/Go/go-structs2 15:01:10  553 
 $ go run go-structs2.go
-Adresse von es1: &{}
-Adresse von es2: &{}
-Adresse von es3: &{}
+Adresse von es1: 0x5a5c40
+Adresse von es2: 0x5a5c40
+Adresse von es3: 0x5a5c40
