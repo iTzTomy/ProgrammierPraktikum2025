@@ -1,0 +1,14 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_argparse 00:36:39  926 
+$ python argparsetest.py --config myconfig.cfg --maxdepth 3 --batch a.txt b.txt c.txt
+Namespace(config='myconfig.cfg', maxdepth=3, batch=['a.txt', 'b.txt', 'c.txt'])
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_argparse 00:36:45  927 
+$ python argparsetest.py -c foo.conf --depth 5 -b file1.txt
+Namespace(config='foo.conf', maxdepth=5, batch=['file1.txt'])
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_argparse 00:36:50  928 
+$ python argparsetest.py --config myconfig.cfg --batch
+usage: argparsetest.py [-h] [--config configfile] [--maxdepth N] [--batch file [file ...]]
+argparsetest.py: error: argument --batch/-b: expected at least one argument
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_argparse 00:36:54  929 
+$ python argparsetest.py -b report.txt --maxdepth abc
+usage: argparsetest.py [-h] [--config configfile] [--maxdepth N] [--batch file [file ...]]
+argparsetest.py: error: argument --maxdepth/--depth/-m/-d: invalid int value: 'abc'
