@@ -6,3 +6,4 @@ Zusätzlich kommen aber noch `padding`, `border` und `margin` dazu. Dadurch ist 
 
 Deshalb werden nur zwei Artikel nebeneinander angezeigt und der nächste Artikel rutscht in die nächste Zeile.
 
+
