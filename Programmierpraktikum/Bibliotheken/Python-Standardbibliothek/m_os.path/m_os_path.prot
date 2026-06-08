@@ -1,12 +1,12 @@
 Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_os.path 00:14:09  906 
 $ python m_os_path.py 
-home directory:  /home/Hristo
+home directory:  /home/Tomy
 home directory exists:  True
-an entry in my home directory: /home/Hristo/.dotnet
+an entry in my home directory: /home/Tomy/.dotnet
 # directories: 9 , # files: 7
-biggest file: /home/Hristo/.bash_history 
-last created: /home/Hristo/.bash_history 
-last changed: /home/Hristo/.bash_history 
+biggest file: /home/Tomy/.bash_history 
+last created: /home/Tomy/.bash_history 
+last changed: /home/Tomy/.bash_history 
 most common file extension: (no extension)
 relative path from home to cwd:  ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_os.path
 path home to cwd and back:  ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_os.path/../../../../../..
