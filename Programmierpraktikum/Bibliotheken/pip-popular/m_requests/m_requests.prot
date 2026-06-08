@@ -1,4 +1,4 @@
-(.venv) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:08:22  1080 
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:08:22  1080 
 $ python m_requests.py do_get https://requests.readthedocs.io human
 Status: 200
 received 22589 characters for https://requests.readthedocs.io/en/latest/
@@ -31,7 +31,7 @@ humans">
 
 
 
-(.venv) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:29:47  1083 
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:29:47  1083 
 $ python m_requests.py do_post  https://httpbin.org/anything '{"a": "wer A sagt", "b": 255}'
 Status: 200
 {

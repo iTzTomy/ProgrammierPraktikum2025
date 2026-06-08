@@ -1,4 +1,4 @@
-### F1: `python m_requests.py do_get https://community.unbounce.com unbounce`
+### *F1: `python m_requests.py do_get https://community.unbounce.com unbounce`*
 
 **Redirect:** `community.unbounce.com` wird auf `documentation.unbounce.com` umgelenkt. 
 
@@ -40,7 +40,7 @@ unbounce.com',fa:"\/hc\/en-us?__cf_chl_f_tk=ZwrJ6VJNT8LS3GDPc_58qRhHXhlS1GfWvmSi
 
 ---
 
-### F2: `python m_requests.py do_get https://amazon.de Amazon` im Gegensatz zu `python m_requests.py do_get https://amazon.de/laskdjfasdf Amazon`
+### *F2: `python m_requests.py do_get https://amazon.de Amazon` im Gegensatz zu `python m_requests.py do_get https://amazon.de/laskdjfasdf Amazon`*
 
 Die normale Amazon-Seite liefert `503` (auch wenn sie inhaltlich existiert), während eine nicht existierende Seite (`/laskdjfasdf`) korrekt `404` zurückgibt.
 
