@@ -1,0 +1,58 @@
+(.venv) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:08:22  1080 
+$ python m_requests.py do_get https://requests.readthedocs.io human
+Status: 200
+received 22589 characters for https://requests.readthedocs.io/en/latest/
+Encoding: utf-8
+Headers:
+        Date:   Tue, 02 Jun 2026 19:08:28 GMT
+        Content-Type:   text/html; charset=utf-8
+        Transfer-Encoding:      chunked
+        Connection:     keep-alive
+        CF-Ray: a058bf345da6cc1b-TXL
+        CF-Cache-Status:        HIT
+        Access-Control-Allow-Origin:    *
+        Age:    4919
+        Cache-Control:  max-age=1200
+        Content-Encoding:       gzip
+        ETag:   "383c984ddcaea61767644a6b6133b3ea"
+        Last-Modified:  Thu, 14 May 2026 19:23:44 GMT
+        Server: cloudflare
+        Strict-Transport-Security:      max-age=31536000; includeSubDomains; preload
+        Vary:   Accept-Encoding
+        access-control-allow-methods:   HEAD, OPTIONS, GET
+        cdn-cache-control:      public
+        cross-origin-opener-policy:     same-origin
+        referrer-policy:        no-referrer-when-downgrade
+        alt-svc:        h3=":443"; ma=86400
+search for 'human':
+humans">
+<h1>Requests: HTTP for Humans™<a class="headerlink" href="#requests-http-for-humans" title="Link to this heading">¶</a></h1>
+<p>Release v2.34.2. (<a class="reference internal" href="user/install/#install"><span class="std std-ref">Installati
+
+
+
+(.venv) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_requests 21:29:47  1083 
+$ python m_requests.py do_post  https://httpbin.org/anything '{"a": "wer A sagt", "b": 255}'
+Status: 200
+{
+  "args": {},
+  "data": "{\"a\": \"wer A sagt\", \"b\": 255}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate",
+    "Content-Length": "29",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.34.2",
+    "X-Amzn-Trace-Id": "Root=1-6a1f2f30-34938bb21818e0b265ae70f9"
+  },
+  "json": {
+    "a": "wer A sagt",
+    "b": 255
+  },
+  "method": "POST",
+  "origin": "84.63.118.43",
+  "url": "https://httpbin.org/anything"
+}

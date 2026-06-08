@@ -1,0 +1,4 @@
+(.venv) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/beautifulsoup 22:15:03  1047 
+$ python beautifulsoup.py
+number of <span> tags declaring difficulty 1 or 2: 15
+Their total timevalue: 16.0

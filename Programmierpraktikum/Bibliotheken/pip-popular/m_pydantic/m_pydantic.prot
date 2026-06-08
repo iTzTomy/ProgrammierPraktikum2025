@@ -1,0 +1,15 @@
+(.venv) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/pip-popular/m_pydantic 01:07:27  1067 
+$ python m_pydantic.py 
+A1: GradeEntry(name='Alan Turing', course='ALP-1', grade=2.0, date=datetime.datetime(2025, 5, 5, 11, 30))
+
+A2: {'name': 'Alan Turing', 'course': 'ALP-1', 'grade': 2.0, 'date': datetime.datetime(2025, 5, 5, 11, 30)}
+
+A3: {"name": "Alan Turing", "course": "ALP-1", "grade": 2.0, "date": "2025-05-05 11:30:00"}
+
+A4: GradeEntry(name='Alan Turing', course='ALP-1', grade=2.0, date='2025-05-05 11:30:00')
+A4 type of date: <class 'str'>
+
+A7: {"name":"Alan Turing","course":"ALP-1","grade":2.0,"date":"2025-05-05T11:30:00"}
+
+A9: name='Alan Turing' course='ALP-1' grade=2.0 date=datetime.datetime(2025, 5, 5, 11, 30)
+A9 type of date: <class 'datetime.datetime'>
