@@ -1,0 +1,11 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_glob 20:02:44  980 
+$ python m_glob.py 
+all txt files: ['6.txt', 'uFO.txt']
+all files with a number: ['SjHi1Q0R', '6.txt', 'o9']
+all directories: ['9NQn/', 'y9KrS1/']
+all files in '9NQn' with two numbers: ['9NQn/725udZ.txt', '9NQn/I89Hp.json']
+all hidden files: ['.gitkeep', '.JqMDLI.txt']
+all files with '[': ['EmT[xV']
+recursive: all json files with 'm': ['mCwTq.json', '9NQn/dmYHbh.json', 'y9KrS1/7Mn/mk1.json']
+recursive: all txt files in subdirs without uppercase first letter: ['9NQn/725udZ.txt', 'y9KrS1/r8cj.txt', 'y9KrS1/.Iyu/u1priW.txt']
+recursive: all txt files, first 3 results: ['6.txt', 'uFO.txt', '9NQn/725udZ.txt']
