@@ -1,0 +1,7 @@
+INFO   127.0.0.1:40978 - "GET /grades HTTP/1.1" 200
+INFO   127.0.0.1:40978 - "GET /grades?page=1&limit=5 HTTP/1.1" 200
+INFO   127.0.0.1:40978 - "GET /grades?page=0&limit=20 HTTP/1.1" 422
+INFO   127.0.0.1:40978 - "GET /students HTTP/1.1" 200
+INFO   127.0.0.1:35752 - "GET /students?page=1&limit=5 HTTP/1.1" 200
+INFO   127.0.0.1:41040 - "GET /courses HTTP/1.1" 200
+INFO   127.0.0.1:41040 - "GET /courses?page=1&limit=5 HTTP/1.1" 200

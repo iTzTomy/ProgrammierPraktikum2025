@@ -1,0 +1,3 @@
+### F1: Nennen Sie eine weitere Nutzungsmöglichkeit der Dependency Injection im Programm.
+
+Dependency Injection eignet sich auch für **Authentifizierung und Autorisierung**: Eine Dependency prüft z. B. einmal zentral, ob ein gültiger API-Schlüssel oder Login vorliegt, und wird dann von allen geschützten Endpunkten wiederverwendet. Ebenso können damit gemeinsame Ressourcen wie eine **Datenbankverbindung** zentral bereitgestellt werden, statt sie in jedem Endpunkt erneut aufzubauen.

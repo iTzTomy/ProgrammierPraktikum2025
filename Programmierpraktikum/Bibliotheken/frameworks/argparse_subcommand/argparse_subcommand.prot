@@ -1,0 +1,65 @@
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:23:33  1099 
+$ python mlh
+usage: mlh [-h] {gitac,lsnew} ...
+mlh: error: the following arguments are required: subcommand
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:23:41  1100 
+$ python mlh gitac
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:24:58  1101 
+$ python mlh gitac
+Namespace(subcommand='gitac')
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:28:38  1102 
+$ python mlh gitac file1
+Namespace(subcommand='gitac', message=None, file=['file1'])
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:29:18  1103 
+$ python mlh gitac file1 file2
+Namespace(subcommand='gitac', message=None, file=['file1', 'file2'])
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:29:27  1104 
+$ python mlh gitac -m "my commit message" file1 file2
+Namespace(subcommand='gitac', message='my commit message', file=['file1', 'file2'])
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:29:36  1105 
+$ python mlh gitac --message "other msg" file1 file2 file3
+Namespace(subcommand='gitac', message='other msg', file=['file1', 'file2', 'file3'])
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:29:46  1106 
+$ python mlh gitac
+usage: mlh gitac [-h] [-m commit msg] file [file ...]
+mlh gitac: error: the following arguments are required: file
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:29:59  1107 
+$ python mlh gitac -m file1
+usage: mlh gitac [-h] [-m commit msg] file [file ...]
+mlh gitac: error: the following arguments are required: file
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:30:12  1108 
+$ python mlh lsnew file1
+Namespace(subcommand='lsnew', age='48h', file=['file1'])
+
+
+
+(propra) Tomy@Tomy* ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/argparse_subcommand/mlh 22:31:12  1109 
+$ python mlh lsnew --age 30s file1 file2
+Namespace(subcommand='lsnew', age='30s', file=['file1', 'file2'])
