@@ -1,0 +1,14 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/sorted-and-sort 19:43:19  971 
+$ python sorted-and-sort.py 
+Tupel von Alter, Gewicht, Körpergröße
+[(22, 69, 177), (22, 71, 172), (48, 72, 174), (38, 89, 179), (71, 59, 170)]
+Sortiert:
+[(22, 69, 177), (22, 71, 172), (38, 89, 179), (48, 72, 174), (71, 59, 170)]
+Sortiert nach Körpergröße 1:
+[(71, 59, 170), (22, 71, 172), (48, 72, 174), (22, 69, 177), (38, 89, 179)]
+Sortiert nach Körpergröße 2:
+[(71, 59, 170), (22, 71, 172), (48, 72, 174), (22, 69, 177), (38, 89, 179)]
+Sortiert nach Übergewicht:
+[(71, 59, 170), (22, 69, 177), (48, 72, 174), (22, 71, 172), (38, 89, 179)]
+Sortiert in Gewichtsgruppen:
+[(22, 71, 172), (71, 59, 170), (22, 69, 177), (38, 89, 179), (48, 72, 174)]
