@@ -1,4 +1,4 @@
-(propra) Hristo@RLP ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/FastAPI-GET 22:51:22  1155 
+(propra) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/frameworks/FastAPI-GET 22:51:22  1155 
 $ fastapi dev FastAPI-GET.py
    INFO   127.0.0.1:51248 - "GET / HTTP/1.1" 200
       INFO   127.0.0.1:33184 - "GET /hello HTTP/1.1" 200
