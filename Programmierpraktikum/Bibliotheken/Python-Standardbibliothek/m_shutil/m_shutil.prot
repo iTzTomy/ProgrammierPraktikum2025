@@ -1,0 +1,23 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_shutil 16:55:08  1023 
+$ python m_shutil.py 
+
+this is 'file1' in '/home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_shutil/destination'
+
+permissions of file2:
+-rwxr--r-- 1 Tomy Tomy 65 Jun  1 16:55 /home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_shutil/destination/file2
+
+all files in /home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_shutil/destination/dir
+total 12
+-rwxr--r-- 1 Tomy Tomy 72 Jun  1 16:26 a
+-rw-r--r-- 1 Tomy Tomy  0 Jun  1 16:26 b
+-rw-r--r-- 1 Tomy Tomy  0 Jun  1 16:26 c
+-rwxr--r-- 1 Tomy Tomy 69 Jun  1 16:26 file1
+-rwxr--r-- 1 Tomy Tomy 65 Jun  1 16:55 file2
+
+all files in /home/Tomy/ws/propra-2025-10/Programmierpraktikum/Bibliotheken/Python-Standardbibliothek/m_shutil/destination/unpacked
+total 12
+-rwxr--r-- 1 Tomy Tomy 72 Jun  1 16:26 a
+-rw-r--r-- 1 Tomy Tomy  0 Jun  1 16:26 b
+-rw-r--r-- 1 Tomy Tomy  0 Jun  1 16:26 c
+-rwxr--r-- 1 Tomy Tomy 69 Jun  1 16:26 file1
+-rwxr--r-- 1 Tomy Tomy 65 Jun  1 16:55 file2
