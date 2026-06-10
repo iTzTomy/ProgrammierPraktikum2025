@@ -1,0 +1,18 @@
+Tomy@Tomy ~ 15:47:50  657 
+$ mkdir ~/venv
+Tomy@Tomy ~ 15:48:10  658 
+$ python -m venv ~/venv/propra
+Tomy@Tomy ~ 15:48:16  659 
+$ which python
+/home/Tomy/ws/propra-2025-10/.venv/bin/python
+Tomy@Tomy ~ 15:48:18  660 
+$ source ~/venv/propra/bin/activate
+(propra) Tomy@Tomy ~ 15:48:22  661 
+$ which python
+/home/Tomy/venv/propra/bin/python
+Tomy@Tomy ~ 15:48:26  662 
+$ init_propra
+(propra) Tomy@Tomy ~/ws/propra-2025-10 15:52:07  663
+$ which python
+/home/Tomy/venv/propra/bin/python
+(propra) Tomy@Tomy ~/ws/propra-2025-10 15:52:14  664
