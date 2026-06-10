@@ -1,0 +1,9 @@
+(.venv) Tomy@Tomy ~/ws 13:37:03  570 
+$ git clone https://git.imp.fu-berlin.de/tomyd05/propra-scratch.git
+Cloning into 'propra-scratch'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+(.venv) Tomy@Tomy ~/ws 13:38:31  571 
