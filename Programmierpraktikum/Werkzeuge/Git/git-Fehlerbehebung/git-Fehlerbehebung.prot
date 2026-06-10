@@ -1,0 +1,128 @@
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:15:56  586 
+$ code amend.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:21:08  587 
+$ git add amend.md 
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:22:12  588 
+$  git commit -m "%git-Fehlerbehebung 0h"
+[main 9a24be1] %git-Fehlerbehebung 0h
+ 1 file changed, 1 insertion(+)
+ create mode 100644 amend.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:23:12  588 
+$ git commit --amend
+[main 9544907] %git-Fehlerbehebung 0h
+ Date: Wed Jun 10 14:23:12 2026 +0200
+ 1 file changed, 2 insertions(+)
+ create mode 100644 amend.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:28:30  590 
+$ code add.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:31:40  591 
+$ code remove.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:31:49  592 
+$ git add add.md remove.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:33:15  593 
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   add.md
+        new file:   remove.md
+
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:33:20  594 
+$ git restore --staged remove.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:34:17  595 
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   add.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        remove.md
+
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:34:26  596 
+$ git commit -m "Add add.md"
+[main 5a5eb97] Add add.md
+ 1 file changed, 1 insertion(+)
+ create mode 100644 add.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:36:48  597 
+$ git add remove.md
+$ git commit -m "Add remove.md"
+[main 7f84668] Add remove.md
+ 1 file changed, 1 insertion(+)
+ create mode 100644 remove.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:37:07  598
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 4 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   checkout.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:50:51  608 
+$ git checkout -- checkout.md 
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:51:06  609 
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 4 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:51:24  610 
+$ git add restore.md 
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:59:08  611
+$ git commit restore.md 
+[main cfc4218] adding restore.md
+ 1 file changed, 1 insertion(+)
+ create mode 100644 restore.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:59:32  612
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 5 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   restore.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:59:40  613 
+$ git restore restore.md 
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:59:54  614
+$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 5 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+(.venv) Tomy@Tomy ~/ws/propra-scratch 14:59:57  626 
+$ git add restore.md 
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:05:45  627 
+$ git commit -m "restore.md falsch geändert"
+[main d65975d] restore.md falsch geändert
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:06:11  628 
+$ git log --oneline
+d65975d (HEAD -> main) restore.md falsch geändert
+cfc4218 adding restore.md
+31e272d Add checkout.md
+7f84668 Add remove.md
+5a5eb97 Add add.md
+9544907 %git-Fehlerbehebung 0h
+f05b872 (origin/main, origin/HEAD) Initial commit
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:07:16  629 
+$ git restore --source=cfc4218 restore.md
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:09:05  631 
+$ cat restore.md
+Ich bin restore.md(.venv) Tomy@Tomy ~/ws/propra-scratch 15:09:18  632 
