@@ -1,0 +1,73 @@
+Tomy@Tomy ~/ws/propra-2025-10 15:58:55  578 
+$ init_propra
+(propra) Tomy@Tomy ~/ws/propra-2025-10 15:59:03  579 
+$ which python
+/home/Tomy/venv/propra/bin/python
+(propra) Tomy@Tomy ~/ws/propra-2025-10 15:59:06  580 
+$ python -c "import colorama"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import colorama
+ModuleNotFoundError: No module named 'colorama'
+(propra) Tomy@Tomy ~/ws/propra-2025-10 15:59:30  581 
+$ pip install colorama==0.4.4
+Collecting colorama==0.4.4
+  Downloading colorama-0.4.4-py2.py3-none-any.whl.metadata (14 kB)
+Downloading colorama-0.4.4-py2.py3-none-any.whl (16 kB)
+Installing collected packages: colorama
+Successfully installed colorama-0.4.4
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:00:03  582 
+$ python -c "import colorama"
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:00:27  583 
+$ python -c "import colorama as c; print('Ich bin ein' + c.Fore.RED + ' rotes ' + c.Style.RESET_ALL + 'Wort')"
+Ich bin ein rotes Wort
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:00:39  584 
+$ pip freeze
+colorama==0.4.4
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:00:50  585 
+$ pip install --upgrade colorama
+Requirement already satisfied: colorama in /home/Tomy/venv/propra/lib/python3.13/site-packages (0.4.4)
+Collecting colorama
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: colorama
+  Attempting uninstall: colorama
+    Found existing installation: colorama 0.4.4
+    Uninstalling colorama-0.4.4:
+      Successfully uninstalled colorama-0.4.4
+Successfully installed colorama-0.4.6
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:00:59  586 
+$ pip freeze
+colorama==0.4.6
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:01:04  587 
+$ pip show colorama
+Name: colorama
+Version: 0.4.6
+Summary: Cross-platform colored terminal text.
+Home-page: https://github.com/tartley/colorama
+Author: 
+Author-email: Jonathan Hartley <tartley@tartley.com>
+License: 
+Location: /home/Tomy/venv/propra/lib/python3.13/site-packages
+Requires: 
+Required-by: 
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:01:09  588 
+$ pip uninstall colorama
+Found existing installation: colorama 0.4.6
+Uninstalling colorama-0.4.6:
+  Would remove:
+    /home/Tomy/venv/propra/lib/python3.13/site-packages/colorama-0.4.6.dist-info/*
+    /home/Tomy/venv/propra/lib/python3.13/site-packages/colorama/*
+Proceed (Y/n)? Y
+  Successfully uninstalled colorama-0.4.6
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:01:18  589 
+$ pip freeze
+(propra) Tomy@Tomy ~/ws/propra-2025-10 16:01:41  591 
+$ cd Programmierpraktikum/Werkzeuge/Paketmanager/pip/
+(propra) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/Paketmanager/pip 16:03:47  592 
+$ echo "colorama" > requirements.txt
+(propra) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/Paketmanager/pip 16:03:49  593 
+$ pip freeze > requirements.txt
+(propra) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/Paketmanager/pip 16:04:04  594 
+$ cat requirements.txt
+(propra) Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/Paketmanager/pip 16:04:19  595 
