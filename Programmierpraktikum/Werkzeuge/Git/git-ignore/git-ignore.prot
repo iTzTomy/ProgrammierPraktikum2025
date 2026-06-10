@@ -13,4 +13,23 @@ index 0000000..e43b0f9
 +++ b/.gitignore
 @@ -0,0 +1 @@
 +.DS_Store
-(.venv) Tomy@Tomy ~/ws/propra-2025-10 13:57:02  583 
+(.venv) Tomy@Tomy ~/ws/propra-2025-10 13:57:02  583  
+$ git -P show HEAD
+commit a5d9fced2ac6e50f8e8d094eb8fba9643ee2a2fa (HEAD -> main, origin/main, origin/HEAD)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Wed Jun 10 14:02:55 2026 +0200
+
+    %git-ignore 0.25h
+
+diff --git a/.gitignore b/.gitignore
+index 1c36898..2f10596 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -1,4 +1,5 @@
+ .DS_Store
++
+ # Python bytecode
+ __pycache__/
+ *.py[cod]
+\ No newline at end of file
+(.venv) Tomy@Tomy ~/ws/propra-2025-10 14:03:02  583 
