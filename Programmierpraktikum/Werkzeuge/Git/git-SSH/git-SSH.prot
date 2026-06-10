@@ -1,0 +1,16 @@
+$ ssh -T git@git.imp.fu-berlin.de
+Welcome to GitLab, @tomyd05!
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:26:40  642 
+$ git remote -v
+origin  https://git.imp.fu-berlin.de/tomyd05/propra-scratch.git (fetch)
+origin  https://git.imp.fu-berlin.de/tomyd05/propra-scratch.git (push)
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:26:45  643 
+$ git remote set-url origin git@git.imp.fu-berlin.de:tomyd05/propra-scratch.git
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:27:48  644 
+$ git remote -v
+origin  git@git.imp.fu-berlin.de:tomyd05/propra-scratch.git (fetch)
+origin  git@git.imp.fu-berlin.de:tomyd05/propra-scratch.git (push)
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:27:51  645 
+$ git pull
+Already up to date.
+(.venv) Tomy@Tomy ~/ws/propra-scratch 15:28:00  646 
