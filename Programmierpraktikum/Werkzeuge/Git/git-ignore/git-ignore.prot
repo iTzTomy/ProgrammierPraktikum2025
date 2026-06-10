@@ -33,3 +33,21 @@ index 1c36898..2f10596 100644
  *.py[cod]
 \ No newline at end of file
 (.venv) Tomy@Tomy ~/ws/propra-2025-10 14:03:02  583 
+$ git -P show HEAD
+commit a2a8ff3289f52db0f18d861d8cfe97a00d1be23c (HEAD -> main, origin/main, origin/HEAD)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Wed Jun 10 14:10:17 2026 +0200
+
+    %git-ignore 0.25h
+
+diff --git a/.gitignore b/.gitignore
+index 9caff34..643554a 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -15,4 +15,4 @@ __pycache__/
+ !*.code-workspace
+ 
+ # VS Code Extensions
+-*.vsix
+\ No newline at end of file
++*.vsix
