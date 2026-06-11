@@ -117,6 +117,17 @@ FROM courses;
 
 -- A12
 
+SELECT students.name AS student_name, courses.name AS course_name
+FROM students
+LEFT JOIN courses ON students.course_id = courses.id
+UNION
+SELECT students.name AS student_name, courses.name AS course_name
+FROM courses
+LEFT JOIN students ON students.course_id = courses.id
+ORDER BY course_name ASC;
+
+-- A13
+
 SELECT students.name AS student, courses.teacher FROM students
 LEFT JOIN courses ON 1 = 1
 UNION
