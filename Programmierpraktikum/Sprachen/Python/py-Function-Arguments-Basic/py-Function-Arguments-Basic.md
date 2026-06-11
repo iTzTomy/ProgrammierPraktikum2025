@@ -102,7 +102,7 @@ Positionsargumente müssen vor Schlüsselwortargumenten stehen, damit die Zuordn
 Variante 1: Die Funktion verwendet nur Positionsargumente.
 
 ```Python
-taschenrechner(zahl1, operator, zahl2)
+taschenrechner(zahl1, operator, zahl2, /)
 ```
 
 Variante 2: Die Funktion verwendet nur Schlüsselwortargumente.
@@ -116,7 +116,7 @@ Durch das Einfügen eines "*" in den Funktionsparametern wird festgelegt, dass a
 Variante 3: Der mathematische Operator ist zwangsweise ein Schlüsselwortargument, während die beiden Eingabezahlen zwangsweise Positionsargumente sind.
 
 ```Python
-taschenrechner(zahl1, zahl2, *, operator)
+taschenrechner(zahl1, zahl2, /, *, operator)
 ```
 
 Variante 3 ist am sinnvollsten, weil die Zahlen als Positionsargumente übergeben werden und der Operator klar als Schlüsselwortargument erkennbar ist. Das macht die Funktion leichter verständlich und weniger fehleranfällig.
