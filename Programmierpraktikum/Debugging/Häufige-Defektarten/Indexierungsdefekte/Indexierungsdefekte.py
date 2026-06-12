@@ -25,4 +25,4 @@ def find_substring(outer_string: str, sub_string:str) -> (str, str):
     return outer_string[:(i+not_found)], outer_string[(i+not_found):]
 
 
-print(find_substring("Hello", "Hi"))
+print(find_substring("Hello", "l"))
