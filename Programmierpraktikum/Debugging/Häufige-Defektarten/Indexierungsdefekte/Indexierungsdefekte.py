@@ -10,19 +10,19 @@ def find_substring(outer_string: str, sub_string:str) -> (str, str):
 
     outer_len = len(outer_string)
     sub_len = len(sub_string)
-    flag = 1
+    not_found = 1
     i = 0   # declaring i beforehand so we can use it in the return statement
 
     for i in range(outer_len):
         for j in range(sub_len):
-            if outer_string[i+j] != sub_string[j]:
+            if i + j >= outer_len or outer_string[i+j] != sub_string[j]:  # prüfen, ob der Substring über das Stringende hinausgeht
                 break
         else:
             # wind up here if for j loop terminates naturally
-            flag = 0
+            not_found = 0
             break  # break out of i loop
 
-    return outer_string[:(i+flag)], outer_string[(i+flag):]
+    return outer_string[:(i+not_found)], outer_string[(i+not_found):]
 
 
-print(find_substring("Hello", "l"))
+print(find_substring("Hello", "Hi"))
