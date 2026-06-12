@@ -37,7 +37,7 @@ def draw_card(name: str, deck: list, player_hand: dict) -> None:
         if card_rank in player_hand:
             # append this suit to the list
             player_hand[card_rank].append(card_suit)
-            if len(player_hand) == 4:
+            if len(player_hand[card_rank]) == 4:  # prüfen, ob vier Karten desselben Rangs vorhanden sind
                 print(f"{name} lays down {card_rank}")
                 del player_hand[card_rank]
         else:
