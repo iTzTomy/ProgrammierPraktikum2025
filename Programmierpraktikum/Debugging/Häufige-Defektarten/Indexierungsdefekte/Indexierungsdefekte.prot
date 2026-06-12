@@ -1,0 +1,51 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 14:52:57  702 
+$ git add Indexierungsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 14:52:59  703 
+$ git commit -m"Indexierungsdefekte.py Basisversion"
+[main e412fbd] Indexierungsdefekte.py Basisversion
+ 1 file changed, 28 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Indexierungsdefekte/Indexierungsdefekte.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 15:18:58  715 
+$ git add Indexierungsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 15:19:08  716 
+$ git commit -m"Indexierungsdefekte.py Defektkorrektur"
+[main 81b0b07] Indexierungsdefekte.py Defektkorrektur
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 15:19:10  717 
+$ git -P show HEAD
+commit 81b0b07071188aff2b2147af568016dd91814b3f (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Fri Jun 12 15:19:10 2026 +0200
+
+    Indexierungsdefekte.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Indexierungsdefekte/Indexierungsdefekte.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Indexierungsdefekte/Indexierungsdefekte.py"
+index 0c13282..b603d07 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Indexierungsdefekte/Indexierungsdefekte.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Indexierungsdefekte/Indexierungsdefekte.py"
+@@ -10,19 +10,19 @@ def find_substring(outer_string: str, sub_string:str) -> (str, str):
+ 
+     outer_len = len(outer_string)
+     sub_len = len(sub_string)
+-    flag = 1
++    not_found = 1
+     i = 0   # declaring i beforehand so we can use it in the return statement
+ 
+     for i in range(outer_len):
+         for j in range(sub_len):
+-            if outer_string[i+j] != sub_string[j]:
++            if i + j >= outer_len or outer_string[i+j] != sub_string[j]:  # prüfen, ob der Substring über das Stringende hinausgeht
+                 break
+         else:
+             # wind up here if for j loop terminates naturally
+-            flag = 0
++            not_found = 0
+             break  # break out of i loop
+ 
+-    return outer_string[:(i+flag)], outer_string[(i+flag):]
++    return outer_string[:(i+not_found)], outer_string[(i+not_found):]
+ 
+ 
+ print(find_substring("Hello", "l"))
+\ No newline at end of file
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Indexierungsdefekte 15:19:14  718 
