@@ -27,8 +27,10 @@ def secret_santa(input_list: list[str]) -> dict[str, str]:
 
         if len(receivers_list) == 2:
             if receivers_list.count(input_list[-1]) == 1:
-                return_dict[person] = input_list[-1]
-                return_dict[input_list[-1]] = person
+                last_person = input_list[-1]  # letzte Person aus der Eingabeliste merken
+                receivers_list.remove(last_person)  # letzte Person aus den möglichen Empfängern entfernen
+                return_dict[person] = last_person  # aktuelle Person beschenkt die letzte Person
+                return_dict[last_person] = receivers_list[0]  # letzte Person beschenkt den übrigen Empfänger
                 break
 
         """ The typical situation, just randomly pick
