@@ -1,0 +1,35 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:37:18  702 
+$ git add Defekte-in-Ausdrücken.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:37:22  703 
+$ git commit -m"Defekte-in-Ausdrücken.py Basisversion"
+[main 20329d0] Defekte-in-Ausdrücken.py Basisversion
+ 1 file changed, 45 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-in-Ausdr\303\274cken/Defekte-in-Ausdr\303\274cken.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:37:28  704 
+$ git add Defekte-in-Ausdrücken.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:44:05  705 
+$ git commit -m"Defekte-in-Ausdrücken.py Defektkorrektur"
+[main bba5b77] Defekte-in-Ausdrücken.py Defektkorrektur
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:44:33  706 
+$ git -P show HEAD
+commit bba5b770de01d70945fb6870655e850a269b15f7 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Fri Jun 12 14:44:33 2026 +0200
+
+    Defekte-in-Ausdrücken.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-in-Ausdr\303\274cken/Defekte-in-Ausdr\303\274cken.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-in-Ausdr\303\274cken/Defekte-in-Ausdr\303\274cken.py"
+index 0f9366f..af7d63c 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-in-Ausdr\303\274cken/Defekte-in-Ausdr\303\274cken.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-in-Ausdr\303\274cken/Defekte-in-Ausdr\303\274cken.py"
+@@ -37,7 +37,7 @@ def draw_card(name: str, deck: list, player_hand: dict) -> None:
+         if card_rank in player_hand:
+             # append this suit to the list
+             player_hand[card_rank].append(card_suit)
+-            if len(player_hand) == 4:
++            if len(player_hand[card_rank]) == 4:  # prüfen, ob vier Karten desselben Rangs vorhanden sind
+                 print(f"{name} lays down {card_rank}")
+                 del player_hand[card_rank]
+         else:
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-in-Ausdrücken 14:44:45  707 
