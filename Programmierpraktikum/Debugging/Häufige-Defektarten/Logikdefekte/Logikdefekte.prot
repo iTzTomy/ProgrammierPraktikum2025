@@ -1,0 +1,42 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:33:25  702 
+$ git add Logikdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:33:26  703 
+$ git commit -m"Logikdefekte.py Basisversion"
+[main 8396cc5] Logikdefekte.py Basisversion
+ 1 file changed, 55 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Logikdefekte/Logikdefekte.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:33:31  704 
+$ python Logikdefekte.py
+{'Tom': 'Paul', 'Joe': 'Donna', 'Donna': 'Tom', 'Susan': 'Joe', 'Paul': 'Susan'}
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:50:34  705 
+$ git add Logikdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:50:51  706 
+$ git commit -m"Logikdefekte.py Defektkorrektur"
+[main 0747eed] Logikdefekte.py Defektkorrektur
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:50:55  707 
+$ git -P show HEAD
+commit 0747eed8d3a07d4ecd260c9c768cdbe2a5fdb544 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Fri Jun 12 15:50:55 2026 +0200
+
+    Logikdefekte.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Logikdefekte/Logikdefekte.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Logikdefekte/Logikdefekte.py"
+index 8101e6d..610d6d5 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Logikdefekte/Logikdefekte.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Logikdefekte/Logikdefekte.py"
+@@ -27,8 +27,10 @@ def secret_santa(input_list: list[str]) -> dict[str, str]:
+ 
+         if len(receivers_list) == 2:
+             if receivers_list.count(input_list[-1]) == 1:
+-                return_dict[person] = input_list[-1]
+-                return_dict[input_list[-1]] = person
++                last_person = input_list[-1]  # letzte Person aus der Eingabeliste merken
++                receivers_list.remove(last_person)  # letzte Person aus den möglichen Empfängern entfernen
++                return_dict[person] = last_person  # aktuelle Person beschenkt die letzte Person
++                return_dict[last_person] = receivers_list[0]  # letzte Person beschenkt den übrigen Empfänger
+                 break
+ 
+         """ The typical situation, just randomly pick
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Logikdefekte 15:50:58  708 
