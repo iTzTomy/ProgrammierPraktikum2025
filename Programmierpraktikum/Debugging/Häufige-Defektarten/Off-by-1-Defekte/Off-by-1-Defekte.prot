@@ -1,0 +1,35 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:43:54  744 
+$ git add Off-by-1-Defekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:44:07  745 
+$ git commit -m"Off-by-1-Defekte.py Basisversion"
+[main bd0e290] Off-by-1-Defekte.py Basisversion
+ 1 file changed, 49 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Off-by-1-Defekte/Off-by-1-Defekte.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:47:52  747 
+$ git add Off-by-1-Defekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:48:54  748 
+$ git commit -m"Off-by-1-Defekte.py Defektkorrektur"
+[main ac8fe75] Off-by-1-Defekte.py Defektkorrektur
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:48:57  749 
+$ git -P show HEAD
+commit ac8fe7538ae22b3df8a17876150852d8f42abdd0 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Sat Jun 13 13:48:57 2026 +0200
+
+    Off-by-1-Defekte.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Off-by-1-Defekte/Off-by-1-Defekte.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Off-by-1-Defekte/Off-by-1-Defekte.py"
+index 1d92571..e818a67 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Off-by-1-Defekte/Off-by-1-Defekte.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Off-by-1-Defekte/Off-by-1-Defekte.py"
+@@ -41,7 +41,7 @@ def showday(daynumber: int, isleapyear: bool) -> (str, int):
+     # now do the computation:
+     if daynumber > 0:
+         for month in months:
+-            if daynumber < month.days:  # the right month
++            if daynumber <= month.days:  # the right month, added = to count the last day of the month
+                 return month.name, daynumber
+             daynumber = daynumber - month.days  # not the right month, subtract it and continue
+     raise ValueError("invalid daynumber")
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Off-by-1-Defekte 13:49:00  750 
