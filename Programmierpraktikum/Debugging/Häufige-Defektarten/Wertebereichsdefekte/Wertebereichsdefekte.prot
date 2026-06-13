@@ -1,0 +1,43 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:43:13  757 
+$ git add Wertebereichsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:43:25  758 
+$ git commit -m"Wertebereichsdefekte.py Basisversion"
+[main 868038f] Wertebereichsdefekte.py Basisversion
+ 1 file changed, 16 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Wertebereichsdefekte/Wertebereichsdefekte.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:43:29  759 
+$ git add Wertebereichsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:45:28  760 
+$ git commit -m"Wertebereichsdefekte.py Defektkorrektur"
+[main ccc605b] Wertebereichsdefekte.py Defektkorrektur
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:45:33  761 
+$ git -P show HEAD
+commit ccc605b47d4fac55bb274fdd25ed584a34b92cf9 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Sat Jun 13 14:45:32 2026 +0200
+
+    Wertebereichsdefekte.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Wertebereichsdefekte/Wertebereichsdefekte.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Wertebereichsdefekte/Wertebereichsdefekte.py"
+index 456d3f6..9931ccd 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Wertebereichsdefekte/Wertebereichsdefekte.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Wertebereichsdefekte/Wertebereichsdefekte.py"
+@@ -9,8 +9,14 @@ def is_prime(number: int) -> bool:
+ 
+     if number <= 1:
+         return False
++    
++    if number in (2, 3):
++        return True
++
++    if number == 4:
++        return False
+ 
+     for i in range(2, int(number * 0.5)):
+         if number % i == 0:
+             return False
+-    return True
++    return True
+\ No newline at end of file
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Wertebereichsdefekte 14:45:36  762 
