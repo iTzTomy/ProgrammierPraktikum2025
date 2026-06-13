@@ -1,0 +1,35 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 14:54:30  763 
+$ git add Defekte-bei-Variablen.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 14:54:33  764 
+$ git commit -m"Defekte-bei-Variablen.py Basisversion"
+[main 25c932d] Defekte-bei-Variablen.py Basisversion
+ 1 file changed, 93 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-bei-Variablen/Defekte-bei-Variablen.py"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 14:54:36  765 
+$ git add Defekte-bei-Variablen.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 15:03:16  766 
+$ git commit -m"Defekte-bei-Variablen.py Defektkorrektur"
+[main e6437fb] Defekte-bei-Variablen.py Defektkorrektur
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 15:03:20  767 
+$ git -P show HEAD
+commit e6437fb3e89be3dce134047323115d955a4aac10 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Sat Jun 13 15:03:20 2026 +0200
+
+    Defekte-bei-Variablen.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-bei-Variablen/Defekte-bei-Variablen.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-bei-Variablen/Defekte-bei-Variablen.py"
+index 1b318d0..4fa15de 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-bei-Variablen/Defekte-bei-Variablen.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Defekte-bei-Variablen/Defekte-bei-Variablen.py"
+@@ -58,7 +58,7 @@ def do_turn(
+         """ ...and use the rank of the card at that index as the one to ask for.
+         """
+         rank_to_check = list(player_hand.keys())[index]
+-        found = check_card(hand_name, opponent_hand, rank_to_check, player_hand)
++        found = check_card(hand_name, player_hand, rank_to_check, opponent_hand) # swapped player- & opponent_hand to match function signature 
+ 
+         if not found:
+             break
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Defekte-bei-Variablen 15:03:24  768 
