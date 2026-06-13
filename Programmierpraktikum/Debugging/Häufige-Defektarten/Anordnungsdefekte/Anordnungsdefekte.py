@@ -26,9 +26,9 @@ def check_card(
             print(f"{name_of_hand} lays down {rank_of_card}")
             del hand_of_player[rank_of_card]
 
-            return True
-        else:
-            return False
+        return True # True zurückgeben, sobald Karten vom Gegner übertragen wurden
+        
+    return False  # False zurückgeben, wenn der Gegner keine passende Karte hatte
 
 
 hand_name = "HAND"
