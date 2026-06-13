@@ -1,0 +1,39 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:07:20  744 
+$ git add Anordnungsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:07:24  745 
+$ git commit -m"Anordnungsdefekte.py Basisversion"
+[main 006315b] Anordnungsdefekte.py Basisversion
+ 1 file changed, 41 insertions(+)
+ create mode 100644 "Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Anordnungsdefekte/Anordnungsdefekte.py"
+ Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:15:51  747 
+$ git add Anordnungsdefekte.py
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:17:06  748 
+$ git commit -m"Anordnungsdefekte.py Defektkorrektur"
+[main 18f9ba7] Anordnungsdefekte.py Defektkorrektur
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:17:09  749 
+$ git -P show HEAD
+commit 18f9ba717fca1d817c4ae8def44c6bbcbb06b679 (HEAD -> main)
+Author: Tomy Duong <tomyd05@mi.fu-berlin.de>
+Date:   Sat Jun 13 14:17:09 2026 +0200
+
+    Anordnungsdefekte.py Defektkorrektur
+
+diff --git "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Anordnungsdefekte/Anordnungsdefekte.py" "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Anordnungsdefekte/Anordnungsdefekte.py"
+index 410e9ac..9a81c3c 100644
+--- "a/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Anordnungsdefekte/Anordnungsdefekte.py"
++++ "b/Programmierpraktikum/Debugging/H\303\244ufige-Defektarten/Anordnungsdefekte/Anordnungsdefekte.py"
+@@ -26,9 +26,9 @@ def check_card(
+             print(f"{name_of_hand} lays down {rank_of_card}")
+             del hand_of_player[rank_of_card]
+ 
+-            return True
+-        else:
+-            return False
++        return True # True zurückgeben, sobald Karten vom Gegner übertragen wurden
++        
++    return False  # False zurückgeben, wenn der Gegner keine passende Karte hatte
+ 
+ 
+ hand_name = "HAND"
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Debugging/Häufige-Defektarten/Anordnungsdefekte 14:17:12  750 
