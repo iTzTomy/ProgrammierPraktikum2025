@@ -1,0 +1,7 @@
+Tomy@Tomy ~/ws/propra-2025-10 14:16:04  773 
+$ cd
+Tomy@Tomy ~ 14:27:07  774 
+$ cd ws/tmp/
+Tomy@Tomy ~/ws/tmp 14:27:16  775 
+$ tar xf propra-etc-tree.tar.xz -C ~/ws/tmp/
+Tomy@Tomy ~/ws/tmp 14:27:17  776 
