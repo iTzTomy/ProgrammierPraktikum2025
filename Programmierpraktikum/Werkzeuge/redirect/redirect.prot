@@ -1,0 +1,71 @@
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:00:25  788 
+$  wc -l /etc/passwd
+22 /etc/passwd
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:00:28  788 
+$ wc -l < /etc/passwd
+22
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:00:33  789 
+$ echo "Hallo Welt!" > redirect_hallo.txt
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:02:07  790 
+$ cat redirect_hallo.txt
+Hallo Welt!
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:02:18  791 
+$ echo "Das ist neu" > redirect_hallo.txt
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:02:24  792 
+$ cat redirect_hallo.txt
+Das ist neu
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:02:28  793 
+$ echo "Hallo Welt!" >> redirect_hallo.txt
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:03:03  794 
+$ cat redirect_hallo.txt
+Das ist neu
+Hallo Welt!
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:03:07  795 
+$ ls /nicht_existent 2> redirect_fehler.txt
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:04:17  796 
+$ cat redirect_fehler.txt
+ls: cannot access '/nicht_existent': No such file or directory
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:04:26  797 
+$ ls /tmp /nicht_existent > redirect_ausgabe_und_fehler.txt 2>&1
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:06:36  798 
+$ cat redirect_ausgabe_und_fehler.txt
+ls: cannot access '/nicht_existent': No such file or directory
+/tmp:
+mcp-HRrZ73
+mcp-lbI9Sc
+systemd-private-c4eab36640c34d2181a823ff4b43d65a-systemd-logind.service-nDe3cH
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:06:41  799 
+$ ls -l /usr/bin | grep grep
+lrwxrwxrwx 1 root root            6 Aug 19  2024 bzegrep -> bzgrep
+lrwxrwxrwx 1 root root            6 Aug 19  2024 bzfgrep -> bzgrep
+-rwxr-xr-x 1 root root         3775 Aug 19  2024 bzgrep
+-rwxr-xr-x 1 root root           41 Jan  4  2024 egrep
+-rwxr-xr-x 1 root root           41 Jan  4  2024 fgrep
+-rwxr-xr-x 1 root root       203152 Jan  4  2024 grep
+lrwxrwxrwx 1 root root           25 Apr  3  2025 lzegrep -> /etc/alternatives/lzegrep
+lrwxrwxrwx 1 root root           25 Apr  3  2025 lzfgrep -> /etc/alternatives/lzfgrep
+lrwxrwxrwx 1 root root           24 Apr  3  2025 lzgrep -> /etc/alternatives/lzgrep
+-rwxr-xr-x 1 root root        39344 Jul 30  2025 pgrep
+lrwxrwxrwx 1 root root            5 Jul 30  2025 pkill -> pgrep
+-rwxr-xr-x 1 root root         4395 Jul 27  2025 ptargrep
+-rwxr-xr-x 1 root root           30 Jul 21  2023 rgrep
+lrwxrwxrwx 1 root root            6 Apr  3  2025 xzegrep -> xzgrep
+lrwxrwxrwx 1 root root            6 Apr  3  2025 xzfgrep -> xzgrep
+-rwxr-xr-x 1 root root        10413 Apr  3  2025 xzgrep
+-rwxr-xr-x 1 root root           29 Jan 17  2025 zegrep
+-rwxr-xr-x 1 root root           29 Jan 17  2025 zfgrep
+-rwxr-xr-x 1 root root         8199 Jan 17  2025 zgrep
+-rwxr-xr-x 1 root root         2830 Mar 11  2025 zipgrep
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:10:07  800 
+$ ls ~/ | xargs wc -l
+wc: go: No such file or directory
+wc: venv: No such file or directory
+wc: ws: No such file or directory
+0 total
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:11:34  801 
+$ ls -l /tmp | tee redirect_tmp.txt
+total 0
+drwx------ 2 Tomy Tomy 40 Jun 20 14:16 mcp-HRrZ73
+drwx------ 2 Tomy Tomy 60 Jun 20 14:16 mcp-lbI9Sc
+drwx------ 3 root root 60 Jun 20 14:15 systemd-private-c4eab36640c34d2181a823ff4b43d65a-systemd-logind.service-nDe3cH
+Tomy@Tomy ~/ws/propra-2025-10/Programmierpraktikum/Werkzeuge/redirect 16:12:33  802 

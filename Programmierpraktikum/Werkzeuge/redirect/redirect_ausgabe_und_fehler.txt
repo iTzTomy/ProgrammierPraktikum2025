@@ -1,0 +1,5 @@
+ls: cannot access '/nicht_existent': No such file or directory
+/tmp:
+mcp-HRrZ73
+mcp-lbI9Sc
+systemd-private-c4eab36640c34d2181a823ff4b43d65a-systemd-logind.service-nDe3cH
