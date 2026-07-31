@@ -1,0 +1,144 @@
+Tomy@Tomy ~/ws/propra-2025-10 12:18:15  822 
+$ ssh tomyd05@andorra.imp.fu-berlin.de
+The authenticity of host 'andorra.imp.fu-berlin.de (160.45.112.11)' can't be established.
+ED25519 key fingerprint is SHA256:bwsqVlKfLgB8KRfz2a+Sog+S6EmfyCCdXJob7yuY3n8.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'andorra.imp.fu-berlin.de' (ED25519) to the list of known hosts.
+tomyd05@andorra.imp.fu-berlin.de's password: 
+Linux andorra 6.12.96+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.96-1 (2026-07-20) x86_64
+#################################################################
+
+Welcome to Freie Universität Berlin
+
+#################################################################
+
+!!! Please don't run compute-jobs on this host !!!
+
+This host is for office work only.
+
+compute-jobs RUNNING on this host WILL BE KILLED without further notice.
+
+
+!!! Bitte keine Rechenjobs auf diesem Rechner laufen lassen !!!
+
+Er dient nur als remote Office-Server.
+
+RECHENJOBS WERDEN ohne Rückfrage GEKILLED.
+
+
+https://www.mi.fu-berlin.de/w/IT/ComputeServer
+
+Last login: Thu Apr 30 21:18:27 2026 from 053d9feb.dynamic.tele-ag.de
+tomyd05@andorra:~$ exit
+Abgemeldet
+Connection to andorra.imp.fu-berlin.de closed.
+Tomy@Tomy ~/ws/propra-2025-10 12:20:05  823 
+Tomy@Tomy ~/ws/propra-2025-10 12:20:05  823 
+$ ssh-keygen -t ed25519 -f ~/.ssh/ed25519
+Generating public/private ed25519 key pair.
+Enter passphrase for "/home/Tomy/.ssh/ed25519" (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/Tomy/.ssh/ed25519
+Your public key has been saved in /home/Tomy/.ssh/ed25519.pub
+The key fingerprint is:
+SHA256:zR3R97gIlRTpizXN8OmlAG/+Ewia73MTFim3L5SkQLA Tomy@Tomy
+The key's randomart image is:
++--[ED25519 256]--+
+|      ..   .+=   |
+|       .. . =.. .|
+|      E.   =.* +.|
+|        .o+.%.* o|
+|        S+o%.@ + |
+|        o o @ =  |
+|         . o + . |
+|          o + +  |
+|         ..o o . |
++----[SHA256]-----+
+Tomy@Tomy ~/ws/propra-2025-10 12:24:58  824 
+$ ssh-copy-id -i ~/.ssh/ed25519.pub tomyd05@andorra.imp.fu-berlin.de
+/usr/bin/ssh-copy-id: INFO: Source of key(s) to be installed: "/home/Tomy/.ssh/ed25519.pub"
+/usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
+/usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
+tomyd05@andorra.imp.fu-berlin.de's password: 
+
+Number of key(s) added: 1
+
+Now try logging into the machine, with: "ssh -i /home/Tomy/.ssh/ed25519 'tomyd05@andorra.imp.fu-berlin.de'"
+and check to make sure that only the key(s) you wanted were added.
+
+Tomy@Tomy ~/ws/propra-2025-10 12:25:51  825 
+$ cat ~/.ssh/ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAh1pUDL8h17GGcVIdhpCM8js0m7CUs9MwqJs2xRb9Ud Tomy@Tomy
+Tomy@Tomy ~/ws/propra-2025-10 12:26:13  826 
+$ ssh -i ~/.ssh/ed25519 tomyd05@andorra.imp.fu-berlin.de
+Linux andorra 6.12.96+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.96-1 (2026-07-20) x86_64
+#################################################################
+
+Welcome to Freie Universität Berlin
+
+#################################################################
+
+!!! Please don't run compute-jobs on this host !!!
+
+This host is for office work only.
+
+compute-jobs RUNNING on this host WILL BE KILLED without further notice.
+
+
+!!! Bitte keine Rechenjobs auf diesem Rechner laufen lassen !!!
+
+Er dient nur als remote Office-Server.
+
+RECHENJOBS WERDEN ohne Rückfrage GEKILLED.
+
+
+https://www.mi.fu-berlin.de/w/IT/ComputeServer
+
+Last login: Fri Jul 31 12:19:19 2026 from 87-77-223-74.mna.fu-berlin.de
+tomyd05@andorra:~$ 
+Tomy@Tomy ~/ws/propra-2025-10 12:30:27  827 
+$ eval "$(ssh-agent -s)"
+Agent pid 14033
+Tomy@Tomy ~/ws/propra-2025-10 12:30:29  828 
+$ ssh-add ~/.ssh/ed25519
+Identity added: /home/Tomy/.ssh/ed25519 (Tomy@Tomy)
+Tomy@Tomy ~/ws/propra-2025-10 12:31:01  829 
+$ ssh tomyd05@andorra.imp.fu-berlin.de
+Linux andorra 6.12.96+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.96-1 (2026-07-20) x86_64
+#################################################################
+
+Welcome to Freie Universität Berlin
+
+#################################################################
+
+!!! Please don't run compute-jobs on this host !!!
+
+This host is for office work only.
+
+compute-jobs RUNNING on this host WILL BE KILLED without further notice.
+
+
+!!! Bitte keine Rechenjobs auf diesem Rechner laufen lassen !!!
+
+Er dient nur als remote Office-Server.
+
+RECHENJOBS WERDEN ohne Rückfrage GEKILLED.
+
+
+https://www.mi.fu-berlin.de/w/IT/ComputeServer
+
+Last login: Fri Jul 31 12:26:33 2026 from 87-77-223-74.mna.fu-berlin.de
+tomyd05@andorra:~$ 
+Tomy@Tomy ~/ws/propra-2025-10 12:35:26  830 
+$ echo 'alias ssha='\''eval "$(ssh-agent -s)" && ssh-add ~/.ssh/ed25519'\''' >> ~/.bashrc
+Tomy@Tomy ~/ws/propra-2025-10 12:35:34  831 
+$ source ~/.bashrc
+Tomy@Tomy ~/ws/propra-2025-10 12:35:40  832 
+$ grep '^alias ssha=' ~/.bashrc
+alias ssha='eval "$(ssh-agent -s)" && ssh-add ~/.ssh/ed25519'
+Tomy@Tomy ~/ws/propra-2025-10 12:35:44  833 
+$ ssha
+Agent pid 16708
+Identity added: /home/Tomy/.ssh/ed25519 (Tomy@Tomy)
+Tomy@Tomy ~/ws/propra-2025-10 12:35:48  834 
