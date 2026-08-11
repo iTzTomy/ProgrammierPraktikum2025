@@ -6,7 +6,7 @@ $ fastapi dev FastAPI-GET.py
       INFO   127.0.0.1:57824 - "GET /grades HTTP/1.1" 200
       INFO   127.0.0.1:56650 - "GET /students HTTP/1.1" 200
       INFO   127.0.0.1:56656 - "GET /courses HTTP/1.1" 200
-      INFO   127.0.0.1:59060 - "GET /student/Alice HTTP/1.1" 404
-      INFO   127.0.0.1:50036 - "GET /student/Bob HTTP/1.1" 404
-      INFO   127.0.0.1:41714 - "GET /course/Math HTTP/1.1" 404
-      INFO   127.0.0.1:41726 - "GET /course/Physics HTTP/1.1" 404
+      INFO   127.0.0.1:37506 - "GET /student/Alice HTTP/1.1" 200
+      INFO   127.0.0.1:37518 - "GET /student/Bob HTTP/1.1" 200
+      INFO   127.0.0.1:46118 - "GET /course/Math HTTP/1.1" 200
+      INFO   127.0.0.1:46118 - "GET /course/Physics HTTP/1.1" 200

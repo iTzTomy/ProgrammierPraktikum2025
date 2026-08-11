@@ -59,12 +59,12 @@ def read_courses() -> set[str]:
 
 
 # A19
-@app.get("/students/{name}")
+@app.get("/student/{name}")
 def read_grades_of_student(name: str) -> list[GradeEntry]:
     return [entry for entry in fake_db if entry.name == name]
 
 
 # A20
-@app.get("/courses/{name}")
+@app.get("/course/{name}")
 def read_grades_of_course(name: str) -> list[GradeEntry]:
     return [entry for entry in fake_db if entry.course == name]
